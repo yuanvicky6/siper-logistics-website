@@ -11,6 +11,52 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'chittagong-congestion-december-space-dec-1-2026',
+    title: 'Chittagong Congestion Tightens December Space to Bangladesh',
+    excerpt: 'Chittagong, the gateway that handles over 90 percent of the trade of Bangladesh, held 25 of 38 container arrivals at anchor for more than 48 hours in the seven days to 30 November, while China to Bangladesh December space tightened and out of gauge rates climbed. At the same time the Drewry composite fell 3 percent to USD 4,032 per 40ft, its fifth straight weekly decline, even as the 1 December FAK hikes to Europe and the Mediterranean took effect. Here is what the spread means for December bookings from China.',
+    date: 'December 1, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The first week of December opens with a market pulling in three directions at once. The Drewry composite has now fallen for five straight weeks, carriers have still pushed their Europe and Mediterranean rate increases live on 1 December, and the port of Chittagong, the gateway that handles more than 90 percent of the trade of Bangladesh, is holding vessels at anchor far longer than usual. For shippers moving cargo from China to Bangladesh, Israel, East Africa and the Mediterranean, the story this week is not one number but a widening spread between lanes. Here is what the data shows and what it means for December bookings.
+
+## Market Snapshot
+
+| Indicator, week of 26 November 2026 | Reading | Change | Source |
+|---|---|---|---|
+| Drewry WCI composite, 26 Nov | USD 4,032 per 40ft | -3 percent weekly, fifth weekly decline | Drewry |
+| Shanghai to New York, 26 Nov | USD 7,615 per 40ft | -7 percent, eighth weekly decline | Drewry |
+| Shanghai to Los Angeles, 26 Nov | USD 6,437 per 40ft | -8 percent | Drewry |
+| Shanghai to Genoa, 26 Nov | USD 4,802 per 40ft | +8 percent | Drewry |
+| Shanghai to Rotterdam, 26 Nov | USD 3,485 per 40ft | flat, second week | Drewry |
+| Chittagong vessel waits, 7 days to 30 Nov | 25 of 38 arrivals over 48 hours | 66 percent | AIS port data |
+
+Transpacific spot rates set a new floor for the season. Drewry counts eight consecutive weekly declines on the trade, with announced blank sailings rising from five to seven for the week ahead. Carriers are cutting capacity into a soft demand patch, and Drewry expects the index to edge lower again. On Asia to Europe and the Mediterranean the picture inverts: Shanghai to Genoa jumped 8 percent, and the FAK increases carriers filed for 1 December are now in effect.
+
+## Chittagong: Most Arrivals Wait Two Days or More
+
+The congestion signal on the Bangladesh lane is the clearest in the region. Port tracking based on AIS data and calling records shows that over the seven days to 30 November, **38 container vessels** arrived at Chittagong and **25 of them, 66 percent, waited more than 48 hours** before working cargo. The median stay across calls was about **60 hours**. The port is currently rated congested.
+
+Part of the squeeze is structural. Industry reporting in The Business Standard put the long stay container backlog at **9,330 TEU, occupying about 22 percent of yard capacity** at the mid year point, tied up by slow customs assessment, valuation disputes and legal cases. Chittagong customs assessment routinely takes **8 to 10 days**, while demurrage at the port typically starts accruing on **day 4**, which means an importer can be paying storage on a box that customs has not yet released. More than **600 cases** connected to detained containers sit before the courts, so the backlog clears slowly even when arrivals ease.
+
+## China to Bangladesh: Space Is the Constraint, Not the Rate
+
+On the China to Bangladesh lane, forwarder market notes for week 48 describe general container space as tight into December, with base rates holding slightly higher week on week and out of gauge and special equipment rates rising sharply. Chittagong capacity is described as scarce, and Colombo transshipment connections are under similar pressure, with some direct strings cancelled or consolidated. Published reference rates from North China remain reasonable on paper, around **USD 1,050 to 1,600 for a 20ft or 40ft box** to Chittagong on services of roughly 30 to 35 days, but a rate that cannot be confirmed against a vessel is not a rate. With waits at the destination port stretching past two days on two thirds of arrivals, the real cost of a December booking is measured in the all-in landed cost, including destination free time.
+
+## Europe Rate Hikes Are Now Live
+
+The 1 December FAK increases that carriers announced in November have taken effect. Drewry put the new Asia to North Europe FAK level at **USD 4,500 to 4,600 per 40ft** and Asia to Mediterranean at **USD 6,400 to 6,800**, with peak season surcharges of **USD 1,000 to 1,500 per 40ft** stacked on top. MSC held North Europe at USD 4,600 while lifting West Mediterranean to **USD 6,500**. Whether these levels hold through mid December depends on how firmly carriers manage the blank sailings they have already announced on the trade. In the United States, a tentative labor agreement has eased the near term strike risk at Los Angeles and Long Beach, removing one wildcard from the global picture. Suez transits recovered to about 60 vessels in the latest weekly count, though most Asia to Europe strings still guard Cape routings in their schedules.
+
+## What Shippers Should Do
+
+- **Book Bangladesh December space now, not on rate alone.** Confirm vessel and cutoff in writing. A low quote without a confirmed booking on a tight lane is a cost, not a saving.
+- **Budget Chittagong dwell into the landed cost.** With two thirds of arrivals waiting over 48 hours and customs assessment running 8 to 10 days, plan destination free time and demurrage exposure before you commit.
+- **Split urgent from non urgent cargo.** Use sea for volume and hold air for time critical stock, where China to Middle East and Gulf capacity remains tight and rates firm.
+- **Treat Europe FAK as the anchor, not the ceiling.** If the December hikes fail to stick, mid December is a better fixing window than the first week.
+
+December rewards shippers who fix space early and price the full landed cost. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, East Africa and beyond, with door to door service, customs clearance and space secured before vessels fill.`,
+  },
+  {
     slug: 'december-pss-air-squeeze-nov-28-2026',
     title: 'Spot Rates Fall. The Surcharges Do Not.',
     excerpt: 'Drewry composite index fell for a third straight week into late November, yet Hapag-Lloyd, Maersk, CMA CGM and MSC stacked fresh peak season surcharges onto December sailings, with the Mediterranean premium over North Europe at USD 1,551 per 40ft. Air capacity into the Middle East tightened at the same time, with China to Tel Aviv rates up 20.3 percent on October. For shippers moving cargo from China to Israel, East Africa, the Mediterranean and Bangladesh, the gap between the published spot index and the all-in invoice has rarely been wider.',
