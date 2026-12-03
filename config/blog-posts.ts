@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'second-december-rate-hike-port-congestion-dec-3-2026',
+    title: 'A Second December Rate Hike Lands as Ports Fill Up',
+    excerpt: 'Carriers filed a second round of December increases, with Maersk lifting Mediterranean 40ft peak season surcharges to USD 2,000 on 14 December and MSC raising North Europe FAK to USD 5,600 on 15 December. The SCFI rebounded 1.88 percent on Europe and the Mediterranean while US lanes fell, Chittagong held 66 percent of arrivals over 48 hours, and Suez return sailings were filling European ports. Here is what the second half of December means for bookings from China.',
+    date: 'December 3, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The first full week of December has produced a split market. The Shanghai Shipping Exchange composite rebounded 1.88 percent in its latest reading, ending three weekly falls, but the gain sits almost entirely on Europe and the Mediterranean. US lanes kept sliding and the Australia trade dropped about 23 percent. Carriers have filed a second round of increases for the second half of December, with Maersk lifting Mediterranean peak season surcharges on 14 December and MSC raising North Europe FAK on 15 December. European ports are tight as Suez return sailings overlap with Cape arrivals, while Chittagong holds two thirds of arrivals over 48 hours. For shippers moving cargo from China to Bangladesh, Israel, Africa and the Middle East, the board rate is only part of the December cost.
+
+## Market Snapshot
+
+| Indicator, latest reading | Reading | Change | Source |
+|---|---|---|---|
+| SCFI composite, published 27 Nov | 3,569.54 | +1.88 percent, ended three falls | Shanghai Shipping Exchange |
+| Shanghai to Europe, 27 Nov | USD 2,435 per TEU | +8.08 percent | SCFI |
+| Shanghai to Mediterranean, 27 Nov | USD 4,261 per TEU | +15.85 percent | SCFI |
+| Shanghai to US West Coast, 27 Nov | USD 6,357 per FEU | -5.27 percent | SCFI |
+| Chittagong waits, 7 days to 3 Dec | 25 of 38 arrivals over 48 hours | 66 percent, median 56 hours | AIS port data |
+
+The headline index rose, but the direction is not uniform. Xeneta chief analyst Peter Sand judged that early December spot rates from the Far East to the Mediterranean could rise a further 10 to 15 percent, with North Europe also set to move up. Drewry research manager Simon Heaney noted that proposed United States tariffs of up to 20 percent on some Chinese goods under new Section 301 measures could pull shipments forward and tighten the US lane.
+
+## A Second December Increase Is on the Table
+
+The first wave of December increases was filed in November. A second wave now targets sailings from 14 and 15 December, and it is larger than the first.
+
+| Carrier | Trade and charge | Effective date | New level |
+|---|---|---|---|
+| Maersk | Far East to North Europe, 40ft PSS | 14 Dec 2026 | USD 1,500, up from 1,000 |
+| Maersk | Far East to Mediterranean, 40ft PSS | 14 Dec 2026 | USD 2,000, up from 1,500 |
+| MSC | Far East to North Europe, 40ft FAK | 15 Dec 2026 | USD 5,600, up from 4,600 |
+| MSC | West, Adriatic and East Mediterranean, 40ft FAK | 15 Dec 2026 | USD 7,500 |
+| MSC | Libya and Tunisia, 40ft FAK | 15 Dec 2026 | USD 9,500, up from 8,000 |
+
+Maersk notice summarised by the China Council for the Promotion of International Trade Zhejiang; MSC notices of 11 and 25 November summarised by 10jqka. The surcharge covers dry, reefer and special equipment from China and a wide list of Far East origins. The 20ft North Europe PSS moves from USD 500 to 750 and the Mediterranean 20ft charge from USD 750 to 1,000. Syria is priced separately in euro at 925 and 1,850. MSC says its FAK includes the fuel surcharge of USD 304 per TEU, but carbon, piracy and canal charges are additional.
+
+Guidance diverges. Maersk quoted USD 3,600 per FEU for week 50 and announced USD 4,500 for the second half, while Ocean Network Express listed USD 5,106 for the second half and HMM USD 5,246. Hapag-Lloyd moved the other way, cutting USD 500 to USD 4,035. A filed increase is a rate on paper, not a collected one, so confirm the pricing trigger in writing.
+
+## Suez Returns Are Filling European Ports
+
+About 60 percent of Asia to Europe capacity is back on the Suez routing, and Maersk expects a full return before March 2027. That helps transit time but has created a port problem. Forwarder Davies Turner warned that returning Suez strings and Cape routed vessels are arriving in overlapping windows, adding delay at European gateways. Kuehne and Nagel reporting put yard occupancy at 99 percent at Hamburg CTH and around 90 percent at Rotterdam MVII, with barge and feeder delays of 12 to 36 hours at ECT. In the Middle East, in port capacity rose 41.4 percent week on week, dragging on turnaround. Gibson data put cumulative crude supply loss since the Strait of Hormuz disruption at about 2.8 billion barrels as of 27 November, so the Gulf risk premium has not gone away.
+
+## Chittagong Still Holds Two Thirds of Arrivals
+
+AIS port tracking updated on 3 December shows 38 container vessels arrived at Chittagong over the previous seven days. Twenty five of them, 66 percent, stayed more than 48 hours, with a median call of 56 hours. The port remains rated congested. Chittagong handles more than 90 percent of the sea trade of Bangladesh, so a two day anchor wait spreads quickly inland. Earlier reporting from The Business Standard put the long stay container backlog at 9,330 TEU, with customs assessment taking 8 to 10 days while demurrage starts around day 4.
+
+## What Shippers Should Do
+
+- **Fix space before 14 and 15 December.** Confirm the vessel, cutoff and pricing trigger in writing. A lower quote without confirmed space is a cost, not a saving.
+- **Budget both FAK and surcharges.** On Mediterranean and North Africa cargo the new FAK sits alongside PSS, carbon, piracy and canal charges. Ask for each as a line.
+- **Price Chittagong dwell into landed cost.** With two thirds of arrivals waiting over 48 hours and customs taking 8 to 10 days, negotiate destination free time.
+- **Split urgent cargo from volume.** Keep volume on ocean and reserve air capacity at a locked rate for time critical stock moving into the Gulf and East Africa.
+- **Watch the US front loading risk.** Proposed tariffs could pull cargoes forward and tighten space even while the published US rate falls.
+
+December is a two speed market, with firm European pricing, soft US and Australia rates, and congestion at both ends of the trade. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, East Africa and the Middle East, with door to door delivery, customs clearance and confirmed space before vessels fill.`,
+  },
+  {
     slug: 'chittagong-congestion-december-space-dec-1-2026',
     title: 'Chittagong Congestion Tightens December Space to Bangladesh',
     excerpt: 'Chittagong, the gateway that handles over 90 percent of the trade of Bangladesh, held 25 of 38 container arrivals at anchor for more than 48 hours in the seven days to 30 November, while China to Bangladesh December space tightened and out of gauge rates climbed. At the same time the Drewry composite fell 3 percent to USD 4,032 per 40ft, its fifth straight weekly decline, even as the 1 December FAK hikes to Europe and the Mediterranean took effect. Here is what the spread means for December bookings from China.',
