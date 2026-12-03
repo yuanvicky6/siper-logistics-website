@@ -43,8 +43,20 @@ function renderContent(content: string) {
     } else if (line.trim() === '') {
       elements.push(<div key={key++} className="mb-2" />)
     } else {
-      const html = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-      elements.push(<p key={key++} className="text-gray-700 leading-relaxed mb-4" dangerouslySetInnerHTML={{ __html: html }} />)
+      // Local markdown images: ![caption](/images/name.jpg)
+      const imgMatch = line.match(/^!\[([^\]]*)\]\((\/[^)]+)\)$/)
+      if (imgMatch) {
+        elements.push(
+          <figure key={key++} className="my-8">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={imgMatch[2]} alt={imgMatch[1]} loading="lazy" className="w-full rounded-xl shadow-md" />
+            {imgMatch[1] && <figcaption className="mt-2 text-center text-sm text-gray-500">{imgMatch[1]}</figcaption>}
+          </figure>
+        )
+      } else {
+        const html = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        elements.push(<p key={key++} className="text-gray-700 leading-relaxed mb-4" dangerouslySetInnerHTML={{ __html: html }} />)
+      }
     }
   }
 

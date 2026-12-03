@@ -11,6 +11,47 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'shenzhen-logistics-expo-2026-israel-bangladesh-lanes-dec-3-2026',
+    title: 'China Logistics Expo 2026: Israel and Bangladesh Lanes in Focus',
+    excerpt: 'The 20th China (Shenzhen) International Logistics and Supply Chain Expo opened on December 2, 2026, with more than 2,500 exhibitors from over 60 countries and a record 130,000 plus square metres. For Spider Logistics the message from the hall is clear: a shipper is served by the corridor that is run well every week. Here is how the company builds its dedicated China to Israel and China to Bangladesh lanes, from consolidated cargo and customs clearance to door to door delivery.',
+    date: 'December 3, 2026',
+    category: 'Industry Insights',
+    readTime: '5-7 min read',
+    coverImage: '/images/cilf-2026-expo-hall-overview.jpg',
+    content: `The 20th China (Shenzhen) International Logistics and Supply Chain Expo opened on December 2, 2026 at the Shenzhen Convention and Exhibition Center in Futian and runs through December 4. The show filled the venue from the first morning: more than 2,500 exhibitors from over 60 countries and regions, a record exhibition area above 130,000 square metres, international exhibitors above 20 percent, and 180,000 professional visitors through the doors on opening day. For Spider Logistics, a freight forwarder built around a small number of well run corridors, the message from the hall is straightforward. Scale matters, but a shipper is served by the lane that is run well, week after week. Two of those lanes, China to Israel and China to Bangladesh, are the ones this company specialises in.
+
+![Exhibition halls at the Shenzhen Convention and Exhibition Center on opening day, December 2, 2026](/images/cilf-2026-expo-hall-overview.jpg)
+
+## A Record Edition in Shenzhen
+
+The 2026 edition is the twentieth of the China (Shenzhen) International Logistics and Supply Chain Expo, the only logistics exposition in China approved to carry the word China in its title. For the first time the organiser used the entire convention centre, pushing the exhibition area past 130,000 square metres. Exhibitor numbers rose 14 percent to more than 2,500, representing over 60 countries and regions, with international exhibitors making up more than 20 percent. Organisers expect over 330,000 professional visitors from 120 plus countries across the three days, and 180,000 attended on the opening day alone. Seventy plus forums and trade events run alongside the show. Two new areas drew particular attention: a dedicated China Europe Railway Express hall in Hall 5, and an autonomous delivery and AI logistics technology exhibition. Belgium is the guest of honour, with a nearly 100 person delegation built around Liege Airport, Brussels Airport and the Port of Antwerp Bruges.
+
+## International Participation Is the Real Signal
+
+![International pavilions and logistics providers on the show floor in Shenzhen](/images/cilf-2026-expo-international-pavilions.jpg)
+
+The international pavilions were busy throughout the opening day. Germany, Poland, the Netherlands and Luxembourg brought delegations, while companies from Nicaragua, Cyprus, Jamaica, Morocco and Slovakia exhibited in Shenzhen for the first time. That international mix maps onto the cargo flows that matter to shippers in south China. Shenzhen port handled more than 35 million TEU in 2025, up 6 percent, and 31.5 million TEU in the first ten months of 2026, up 7 percent, with more than 270 international liner services and 30 regular cross border e-commerce express routes. Volume on that scale is why a forwarder can offer frequent departures into the Mediterranean and the Indian Ocean rather than occasional sailings.
+
+## China to Israel: Certainty Is the Product
+
+Freight into Israel remains a lane where reliability is worth more than the lowest headline quote. Ocean cargo moves to Haifa and Ashdod in full container loads or as consolidated less than container load, with customs clearance and delivery to the final address arranged as one service. Air cargo into Tel Aviv is reserved for time critical stock, and space is locked with the carrier before cargo is accepted. Routing around restricted airspace and the longer Cape passage on the ocean side have made transit times and surcharges less predictable than published schedules suggest, so the forwarder must confirm the vessel, the cutoff and the trigger date for each charge in writing. For consolidated cargo, one shipment can combine purchases from several suppliers, clear customs once and travel under a single tracking number, with local pickup options in Israel and compensation terms agreed in advance.
+
+## China to Bangladesh: Chittagong to the Door
+
+![Visitors and exhibitors at the China Logistics Expo in Shenzhen, December 2, 2026](/images/cilf-2026-expo-visitors.jpg)
+
+The Bangladesh lane runs on a different logic. Chittagong is the gateway for more than 90 percent of the sea trade of Bangladesh, and port dwell is the cost that surprises first time shippers. AIS port tracking in early December showed 25 of 38 container arrivals waiting more than 48 hours, with a median call of 56 hours. On a lane like that, the quote that wins is the one that includes destination free time and a realistic delivery window, not the one with the lowest ocean freight. Spider Logistics books full containers and consolidated loads into Chittagong, handles customs clearance at the destination and arranges inland delivery to Dhaka and other industrial centres. Space is confirmed before the booking is accepted, and clients receive the vessel name, cutoff and estimated berth window so that dwell can be planned rather than discovered.
+
+## What Shippers Should Take Away
+
+- **Meet the provider, not the price list.** The expo showed how many companies now claim a global network. Ask which lanes they run every week and who actually holds the space on them.
+- **For Israel, pay for certainty.** Lock ocean or air space early, confirm surcharge triggers in writing, and use consolidation to cut handling cost on smaller shipments.
+- **For Bangladesh, price the whole journey.** Destination dwell and customs time can outweigh the ocean rate. Negotiate free time and a realistic delivery window up front.
+- **Use the show as a planning point.** December and January space is being fixed now. A conversation in Shenzhen is a good moment to secure it.
+
+Spider Logistics runs dedicated China to Israel and China to Bangladesh lanes, with ocean and air freight, consolidation, customs clearance and door to door delivery. If you are planning December or January shipments, request a quote and fix the space before the vessels fill.`,
+  },
+  {
     slug: 'second-december-rate-hike-port-congestion-dec-3-2026',
     title: 'A Second December Rate Hike Lands as Ports Fill Up',
     excerpt: 'Carriers filed a second round of December increases, with Maersk lifting Mediterranean 40ft peak season surcharges to USD 2,000 on 14 December and MSC raising North Europe FAK to USD 5,600 on 15 December. The SCFI rebounded 1.88 percent on Europe and the Mediterranean while US lanes fell, Chittagong held 66 percent of arrivals over 48 hours, and Suez return sailings were filling European ports. Here is what the second half of December means for bookings from China.',
