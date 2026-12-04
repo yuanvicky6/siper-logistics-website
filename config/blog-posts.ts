@@ -11,6 +11,51 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'wci-rebound-asia-europe-surge-dec-4-2026',
+    title: 'Five Weeks of Falls End: Asia-Europe Leads a Sharp Rebound',
+    excerpt: 'The Drewry composite ended five straight weekly declines with a 7 percent jump to USD 4,308 per 40ft on 3 December, as Shanghai to Genoa surged 16 percent and Rotterdam 15 percent, while New York slid again and Xeneta daily data confirmed the Europe move. Maersk and MSC have filed a second December round with triggers on 14 and 15 December, schedule reliability fell to 46.6 percent, and the Ramadan import season is squeezing Bangladesh. Here is what the reversal means for December bookings from China.',
+    date: 'December 4, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The slide is over, for now. The Drewry World Container Index rose 7 percent to USD 4,308 per 40ft on 3 December, the first weekly gain after five straight declines, recovering about 77 percent of the November losses in one move. The rebound is narrow but powerful: Asia-Europe and Mediterranean lanes jumped 15 to 16 percent while New York kept sliding, and Drewry expects further falls on that trade. Xeneta daily data confirms the Europe move, and carriers have filed a second December round with triggers on 14 and 15 December. At the same time the Ramadan import season is adding pressure on the Bangladesh lane, where Chittagong still holds two thirds of arrivals at anchor. For shippers moving cargo from China to Bangladesh, Israel, East Africa and the Mediterranean, December is now two markets, not one.
+
+## Market Snapshot
+
+| Indicator, 3 Dec 2026 | Reading | Change | Source |
+|---|---|---|---|
+| Drewry WCI composite | USD 4,308 per 40ft | +7 percent, first gain in five weeks | Drewry |
+| Shanghai to Genoa | USD 5,577 per 40ft | +16 percent | Drewry |
+| Shanghai to Rotterdam | USD 3,994 per 40ft | +15 percent | Drewry |
+| Shanghai to Los Angeles | USD 6,696 per 40ft | +4 percent | Drewry |
+| Shanghai to New York | USD 7,405 per 40ft | -3 percent, a further weekly fall | Drewry |
+| Far East to North Europe | USD 3,842 per 40ft | +14.35 percent over 7 days | Xeneta XSI-C |
+
+Drewry expects further Asia-Europe increases in the coming weeks, while transpacific rates drift lower into weak demand.
+
+## What Lifted Asia-Europe
+
+Drewry attributes the jump to PSS and higher FAK implementation as demand strengthens ahead of the contract renewal season and the Lunar New Year on 6 February 2027. Weekly carrier quotes show the same upward drive. Maersk lifted its China to Europe offer for week 51 to USD 4,200 per FEU from USD 3,600 in week 50, COSCO raised its offer for 8 to 14 December to USD 4,300, OOCL quoted USD 4,050 to 4,100 and MSC added USD 200 to reach USD 4,240 on its special offer rate. Maersk also cancelled the AE3 sailing ex Shanghai on 15 December, removing capacity the same week it lifts the North Europe PSS to USD 1,500 and the Mediterranean PSS to USD 2,000 per 40ft on 14 December. MSC files North Europe FAK of USD 5,600, Mediterranean FAK of USD 7,500 and Black Sea FAK of USD 7,700 from 15 December. The filed North Europe FAK of USD 5,600 sits roughly 40 percent above current Shanghai to Rotterdam spot, a measure of pricing ambition rather than a guaranteed collected level.
+
+## Reliability Keeps Getting Worse
+
+The rebound landed on a late running network. Sea-Intelligence puts October schedule reliability at 46.6 percent, the lowest since September 2022 and down 3.7 points on the month, with late vessels averaging 6.34 days behind schedule. Drewry flags the accelerated Suez return as a key near term risk: vessels returning through Suez and strings still on the longer Cape passage arrive in overlapping windows, disrupting berth plans at congested European ports and reducing effective capacity. On the transpacific side the picture inverts: announced blank sailings fall from five to three next week, effective capacity rises into soft demand, and Drewry expects rates there to decline further. Analysis citing BIMCO puts Asia-Europe load factors near 74 percent against a roughly 85 percent breakeven, a reminder that this rally rests on pricing action and congestion as much as demand.
+
+## Bangladesh: The Ramadan Clock Is Running
+
+On the Bangladesh lane the seasonal clock adds its own pressure. Reporting from The Business Standard on 3 December describes importers racing to land Ramadan cargo as higher freight, a stronger dollar and port delays push costs up. Middle East rerouting has pushed freight on some date shipments from around USD 2,000 to 7,000 to 8,000, with transits nearly twice as long, and Iraq origin cargo now detours through the Gulf or India before reaching Chittagong via Colombo and Singapore. A shortage of lighter vessels has left 30 to 40 mother vessels waiting at the outer anchorage for nearly two weeks, and a waiting mother vessel can cost USD 35,000 to 40,000 per day to keep. Bangladesh Bank eased letter of credit margins for essential imports on 8 November, a directive that runs to 15 March. Vessel data through 3 December shows 38 arrivals at Chittagong in seven days, 25 of them, 66 percent, waiting over 48 hours with a median stay of 56 hours, and the port remains rated congested.
+
+## What Shippers Should Do
+
+- **Fix Europe and Mediterranean space before 14 December.** The PSS and FAK triggers are dated. Confirm the vessel, the cutoff and the pricing trigger in writing before you accept any quote.
+- **Do not read one index as the whole market.** Europe is firm, New York is soft and air capacity into the Middle East is tight. Split urgent cargo into air at a locked rate and keep volume on ocean.
+- **For Bangladesh, plan around Ramadan now.** Book early, confirm feeder and lighter vessel connections, and negotiate destination free time, because dwell at Chittagong plus customs assessment of 8 to 10 days can outweigh the ocean rate.
+- **For Israel and East Africa, budget the all-in invoice.** PSS, carbon and canal charges are additional to FAK on many services. Ask for every line in the quotation.
+- **Watch the Suez transition.** Congestion supports rates now, but a stabilised Suez routing will eventually release capacity. Keep contracts flexible.
+
+December opened with a reversal, not a broad recovery. European pricing is being pushed up by surcharges and congestion while the transpacific keeps sliding, and Bangladesh faces a Ramadan squeeze on top of port dwell. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, East Africa and the Middle East, with customs clearance, consolidation and door to door delivery, and space confirmed before the vessel fills. Contact the team for a December quote.`,
+  },
+  {
     slug: 'shenzhen-logistics-expo-2026-israel-bangladesh-lanes-dec-3-2026',
     title: 'China Logistics Expo 2026: Israel and Bangladesh Lanes in Focus',
     excerpt: 'The 20th China (Shenzhen) International Logistics and Supply Chain Expo opened on December 2, 2026, with more than 2,500 exhibitors from over 60 countries and a record 130,000 plus square metres. For Spider Logistics the message from the hall is clear: a shipper is served by the corridor that is run well every week. Here is how the company builds its dedicated China to Israel and China to Bangladesh lanes, from consolidated cargo and customs clearance to door to door delivery.',
