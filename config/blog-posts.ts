@@ -11,6 +11,60 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'air-freight-capacity-squeeze-dec-5-2026',
+    title: 'Air Freight Tightens Into December as Belly Space Shrinks',
+    excerpt: 'The Baltic Air Freight Index held at 2,988 in the week to 30 November, 26 percent above a year ago, while IATA reported a twelve month high load factor of 49.2 percent and WorldACD tracked spot rates up 5 percent in Week 47. Winter schedules have cut belly space and Gulf hubs are running below normal, pushing Middle East and South Asia air rates to USD 4.37 per kg. With Chinese New Year on 6 February 2027, early booking is the difference between a plan and a premium. Here is what December air capacity means for shipments from China to Israel, Bangladesh and the Gulf.',
+    date: 'December 5, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Air freight has quietly become the tightest part of the December supply chain. The Baltic Air Freight Index (BAI00) stood at 2,988 in the week to 30 November, up 1.5 percent week on week and 26.2 percent above a year ago, according to TAC Index data reported by the Baltic Exchange and BTX Global Logistics. IATA reports the highest cargo load factor in twelve months, and WorldACD says spot rates rose again in Week 47. For shippers moving time critical cargo from China to Israel, Bangladesh, the Gulf and East Africa, the message is simple: capacity is the constraint, and booking early matters more than ever with Chinese New Year on 6 February 2027.
+
+## Market Snapshot
+
+| Indicator, late November 2026 | Reading | Change | Source |
+|---|---|---|---|
+| Baltic Air Freight Index BAI00 | 2,988 | +1.5 percent weekly, +26.2 percent YoY | TAC Index via Baltic Exchange |
+| BAI00 November monthly | 2,896 | +9.23 percent month on month | Baltic Exchange |
+| Hong Kong outbound BAI30 | 5,159 | +2.6 percent weekly, +24.0 percent YoY | TAC Index |
+| Shanghai Pudong outbound BAI80 | 6,393 | -3.7 percent weekly, +11.7 percent YoY | TAC Index |
+| Global air cargo spot rate | USD 3.52 per kg | +5 percent in Week 47 | WorldACD |
+| Middle East and South Asia spot | USD 4.37 per kg | +4 percent weekly, +70 percent YoY | WorldACD |
+| IATA October cargo load factor | 49.2 percent | 12-month high, +2.0 points | IATA |
+
+The direction is clear. Rates are high, and the reason is not a demand boom.
+
+## Why Capacity, Not Demand, Sets the Price
+
+IATA October data show air cargo demand up 4.6 percent year on year, slowing from 7.8 percent in September, while capacity grew only 0.3 percent. That gap pushed the global load factor to 49.2 percent, the highest in twelve months, and cargo yields rose 30.9 percent. Winter schedules have removed passenger belly space, and The Loadstar reports freighter capacity into major European hubs fell 15 percent year on year in late November, with cuts of 36 percent at Budapest, 27 percent at Paris CDG and 24 percent at Liege.
+
+Fuel is part of the story but not all of it. IATA says average jet fuel prices fell for five straight weeks to 27 November, down about 26 percent over the month, yet still 58 percent above a year earlier. The Baltic Exchange notes even a sustained decline arrived too late to change peak season pricing, because much of the space was booked well in advance.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Movement | Source |
+|---|---|---|---|
+| China to Bangladesh, air | Firming into December | +40 percent month on month | Sino Shipping December tracker |
+| China to Israel, 40GP ocean | USD 2,415 to 2,932 | November benchmark range | Sino Shipping |
+| China to Bangladesh, 40GP ocean | USD 3,240 to 3,960 | -10.6 percent month on month | Sino Shipping December |
+| China to Bahrain, 40GP ocean | USD 5,752 to 7,277 | Broadly flat month on month | Sino Shipping December |
+| Asia Pacific to United States, air | USD 7.85 per kg | +37 percent YoY, Week 47 | WorldACD |
+
+The divergence is useful for planning. Ocean space to Bangladesh is softer on some price points while air capacity to the same market is firming fast. When a factory miss costs more than a freight premium, air is the right tool. When a container can absorb a longer transit, sea still wins on landed cost.
+
+## Hub and Port Conditions
+
+Kuehne and Nagel port updates for 25 November to 1 December show Chittagong operations broadly stable, with a 7-day average waiting time of 1.67 days and yard utilisation at 75 to 80 percent. That is a calmer picture than the earlier congestion that tightened December space to Bangladesh. Europe is less relaxed. Bremerhaven yard occupancy reached 105 percent, Antwerp Q913 stood at 97 percent, and Felixstowe reported average arrival delays of 5.61 days. Converging Suez and Cape routings continue to bunch vessels.
+
+Gulf hubs are also running below normal levels, which matters for connections between Asia, the Middle East and Europe. WorldACD reported Middle East and South Asia spot rates up 4 percent in Week 47 to USD 4.37 per kg, about 70 percent above last year. For time critical cargo moving through Dubai or Doha, confirm connection space before you commit to a delivery date.
+
+## What Shippers Should Do
+
+Book December and early January air space now. Chinese New Year falls on 6 February 2027, and the pre holiday rush starts earlier than the calendar suggests. Split urgent stock from planned replenishment; use air for the gap and sea for the volume. Confirm freighter and belly space in writing, not just a rate. Budget for fuel related surcharges even as jet fuel eases, because contracts were set at higher levels. Check destination free time and inland connections, especially for Chittagong and European hubs where yard pressure remains. And price the full landed cost, not the headline rate.
+
+Air rates are high because space is scarce, not because everyone is shipping more. Shippers who secure capacity early will pay less and sleep better. Spider Logistics arranges air and ocean freight from China to Israel, Bangladesh, the Gulf and East Africa, with customs clearance, consolidation and door to door delivery.`
+  },
+  {
     slug: 'wci-rebound-asia-europe-surge-dec-4-2026',
     title: 'Five Weeks of Falls End: Asia-Europe Leads a Sharp Rebound',
     excerpt: 'The Drewry composite ended five straight weekly declines with a 7 percent jump to USD 4,308 per 40ft on 3 December, as Shanghai to Genoa surged 16 percent and Rotterdam 15 percent, while New York slid again and Xeneta daily data confirmed the Europe move. Maersk and MSC have filed a second December round with triggers on 14 and 15 December, schedule reliability fell to 46.6 percent, and the Ramadan import season is squeezing Bangladesh. Here is what the reversal means for December bookings from China.',
