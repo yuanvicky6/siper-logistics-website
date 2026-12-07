@@ -11,6 +11,63 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'imo-net-zero-delay-2029-lng-orders-dec-7-2026',
+    title: 'IMO Delays Net Zero to 2029. Shipowners Keep Ordering.',
+    excerpt: 'IMO MEPC 85 closed on 4 December without adopting the Net Zero Framework, pushing entry into force to 2029 and reopening fuel intensity targets. Shipowners answered with a wave of LNG dual fuel orders, including 79 alternative fuel ships in November and 296 LNG orders year to date. Drewry WCI rose 7 percent to USD 4,308 on congestion rather than demand, while Chittagong held 71 percent of arrivals beyond 48 hours. Here is what the delay and the order book mean for 2027 contracts from China to Bangladesh, Israel, Africa and the Gulf.',
+    date: 'December 7, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The International Maritime Organization spent two weeks in London trying to price shipping emissions. It did not. MEPC 85 closed on 4 December without adopting the Net Zero Framework approved in April 2025. Members agreed an outline and asked lawyers to draft new MARPOL Annex VI text, with entry into force targeted for 2029 and compliance in 2030. Shipowners answered with orders, mostly LNG dual fuel tonnage that can be converted later. For shippers booking 2027 contracts from China to Bangladesh, Israel, Africa and the Gulf, this is a cost and capacity story, not a climate story.
+
+## Market Snapshot
+
+| Indicator, early December 2026 | Reading | Change | Source |
+|---|---|---|---|
+| IMO Net Zero Framework | Not adopted | Entry into force moved to 2029 | IMO via Xinhua |
+| Alternative fuel orders, November | 79 | Two year high, 66 LNG | Splash247 |
+| LNG orders, year to date | 296 | 67 percent of all orders | Splash247 |
+| Chinese yards, 15,000 TEU plus | 93 ships | 94 percent of global orders | Clarksons |
+| Drewry WCI, 3 Dec | USD 4,308 per 40ft | +7 percent, first gain in five weeks | Drewry |
+| SCFI, 4 Dec | 3,606.44 | +36.90 points | Shanghai Exchange |
+| China to North Europe air, 1 Dec | USD 5.40 per kg | +14 percent weekly | Industry reporting |
+
+## What MEPC 85 Decided
+
+The framework approved in April 2025 was expected to become law in 2027. It did not survive December. Delegates produced a new outline covering fuel accounting, reduction pathways, price caps and zero fuel incentives. Secretary General Arsenio Dominguez called it tangible progress, but fuel intensity targets and the two tier compliance mechanism are back on the table. A proposal from Saudi Arabia that non compliant owners invest in projects instead of paying levies remains open. Tuvalu plans to take the dispute to the international courts. Wind propulsion was formally recognised as zero emission. Intersessional groups meet in late March and early April 2027, followed by MEPC 86 on 8 April and MEPC 87 in October. Nothing changes for 2027 shipments. Everything changes for a 2030 contract.
+
+## The Order Book Vote
+
+Shipowners did not wait for legal text. November brought 79 alternative fuel orders, the highest monthly count in two years, and 66 were LNG dual fuel. Year to date LNG accounts for 296 orders, about 67 percent of the total. Alphaliner identified CMA CGM as the buyer behind 12 new 24,000 TEU LNG dual fuel vessels at Jiangsu Yangzijiang, priced at USD 245 to 250 million each for delivery in 2029 and 2030. The yard has not confirmed the client. Clarksons puts a 22,000 to 24,000 TEU LNG dual fuel newbuilding at about USD 237 million, down from USD 264 million a year earlier.
+
+In the first ten months of 2026 Chinese yards won 93 container ships above 15,000 TEU, 94 percent of the global total. Braemar analysts read the order wave as a bet that Red Sea diversions persist: Cape routing consumes vessel time, so a weekly loop needs more ships. Yang Ming cited mature LNG dual fuel technology and fuel supply readiness.
+
+## Rate Context: Congestion, Not Volume
+
+The spot market is driven by schedule disruption, not demand. Drewry World Container Index rose 7 percent to USD 4,308 per 40ft on 3 December, with Shanghai to Genoa up 16 percent to USD 5,577 and Rotterdam up 15 percent to USD 3,994. Shanghai to Los Angeles gained 4 percent to USD 6,696 while New York fell 3 percent to USD 7,405. Freightos FBX showed Asia to US West Coast down 7 percent and Asia to US East Coast down 8 percent. Drewry expects transpacific rates to keep falling as blank sailings ease from five to three.
+
+Carriers have filed a second December round: Maersk Week 51 quotes about USD 4,200 with a PSS of USD 750 per TEU and USD 1,500 per FEU from 14 December, while MSC has published a second half December level of USD 5,600. C.H. Robinson notes ocean prices are softening but pre Lunar New Year bookings may interrupt the trend.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Movement and note | Source |
+|---|---|---|---|
+| Shanghai to Chittagong, textile, 40HQ | USD 4,729 | Maersk, from 1 Dec, 10 to 12 days | Carrier rate card |
+| Shanghai to Chittagong, textile, 40HQ | USD 4,000 | MSC, from 7 Dec, 10 to 12 days | Carrier rate card |
+| Tianjin to Chittagong, 40ft | USD 1,600 | PIL, 30 days, valid to 15 Dec | Forwarder quote |
+| Durban, 40ft | USD 3,180 to 4,320 | 25 to 35 days | Dantful, November |
+| Dar es Salaam, 40ft | USD 5,350 | 22 to 32 days | Dantful, November |
+| Jebel Ali, 40HQ | USD 8,600 | War risk in base rate | Dantful, November |
+
+Chittagong is still the pressure point. AIS data for 5 December showed 42 arrivals over seven days, with 30 of them, 71 percent, waiting more than 48 hours and a median stay of 75 hours. The port handles more than 90 percent of Bangladesh seaborne trade. West Africa surcharges range from USD 300 to USD 2,000 per box. Gulf rates look high partly because war risk cover is inside the base price.
+
+## What Shippers Should Do
+
+Do not treat the 2029 date as permission to ignore carbon cost. Write it into the 2027 tender. Ask carriers how fuel surcharges are calculated, whether the quote assumes a carbon levy, and what happens when a levy starts in 2030. Split spot and contract volumes: the Pacific is soft while Asia Europe is firm, so one global percentage is the wrong planning tool. Book Chittagong space early and budget for demurrage, since 71 percent of arrivals wait beyond two days. For Africa and the Gulf, request the full surcharge schedule. Watch the order book as a capacity signal: 93 large ships at Chinese yards point to more tonnage in 2029 and 2030, good for buyers but late for the next two peak seasons.
+
+The rules slipped four years. The ships did not. Spider Logistics arranges ocean and air freight from China to Israel, Bangladesh, East Africa and the Gulf, with customs clearance, consolidation and door to door delivery, and helps shippers price the full landed cost rather than the headline number.`
+  },
+  {
     slug: 'air-freight-capacity-squeeze-dec-5-2026',
     title: 'Air Freight Tightens Into December as Belly Space Shrinks',
     excerpt: 'The Baltic Air Freight Index held at 2,988 in the week to 30 November, 26 percent above a year ago, while IATA reported a twelve month high load factor of 49.2 percent and WorldACD tracked spot rates up 5 percent in Week 47. Winter schedules have cut belly space and Gulf hubs are running below normal, pushing Middle East and South Asia air rates to USD 4.37 per kg. With Chinese New Year on 6 February 2027, early booking is the difference between a plan and a premium. Here is what December air capacity means for shipments from China to Israel, Bangladesh and the Gulf.',
