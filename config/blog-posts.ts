@@ -11,6 +11,56 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'early-lunar-new-year-intra-asia-rates-dec-8-2026',
+    title: 'An Early Lunar New Year Pulls the Peak Season Into December',
+    excerpt: 'Drewry reported on 3 December that its Intra-Asia Container Index rose 1 percent to USD 1,513 per 40ft, a fourth straight weekly gain, with Shanghai to Jebel Ali up 3 percent to USD 8,899 and Shanghai to Nhava Sheva up 3 percent to USD 3,308. Chinese New Year falls on 6 February 2027, so factory windows are compressed and bookings are moving into December. AIS data on 8 December still rated Chittagong severely congested, with 22 of 40 arrivals waiting over 48 hours, while the port authority pushed for 24 hour clearance and paperless operations by December. SCFI rose 1.03 percent to 3,606.44 on 4 December and Drewry WCI gained 7 percent to USD 4,308. Here is what the early peak means for cargo from China to Bangladesh, Israel, East Africa and the Gulf.',
+    date: 'December 8, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `An early Lunar New Year is pulling the 2027 peak season into December. Drewry reported on 3 December that its Intra-Asia Container Index rose 1 percent to **USD 1,513 per 40ft**, a fourth straight weekly gain, with long haul lanes into South Asia and the Middle East leading. Chinese New Year falls on **6 February 2027**, so factory and export windows are compressed and bookings are moving forward. For cargo from China to Bangladesh, Israel, East Africa and the Gulf, space is tightening on exactly the lanes this business depends on, alongside a Chittagong port that AIS data on 8 December still rated severely congested.
+
+## Market Snapshot
+
+| Indicator, early December 2026 | Reading | Change | Source |
+|---|---|---|---|
+| Drewry Intra-Asia Container Index, 3 Dec | **USD 1,513 per 40ft** | +1 percent, fourth weekly gain | Drewry |
+| Drewry WCI composite, 3 Dec | **USD 4,308 per 40ft** | +7 percent | Drewry |
+| Shanghai to Jebel Ali, 3 Dec | **USD 8,899 per 40ft** | +3 percent | Drewry IACI |
+| Chittagong arrivals, 7 days to 8 Dec | **40 vessels, 22 over 48 hours** | 55 percent delayed | AIS port data |
+
+## Four Weeks of Intra-Asia Gains
+
+The fourth consecutive rise is not broad based. Drewry described a split between firm long haul and soft short haul. Shanghai to Kaohsiung jumped **17 percent to USD 1,397**, Shanghai to Nhava Sheva in India rose **3 percent to USD 3,308**, and Shanghai to Jebel Ali climbed **3 percent to USD 8,899**. Drewry called the pre holiday peak strongly started, with space tightening across most China export lanes. SINO Shipping desk quotes show the same pull: China to Israel 40GP at **USD 3,019 to 3,665**, up **25 percent** month on month.
+
+## Trade Lane Rates
+
+| Lane | Indicative December level | Note | Source |
+|---|---|---|---|
+| Shanghai to Chittagong, 20GP / 40GP / 40HQ | **USD 4,230 / 5,510 / 6,200** | Yard at 75 to 80 percent | Weiyun, 2 Dec |
+| Shekou to Jebel Ali, 40HQ | **USD 9,100** | 7 Dec cutoff | Forwarder spot card |
+| Nansha to Ashdod or Haifa | **USD 5,150 / 6,540** | Israel, Pearl River barge | Forwarder spot card |
+| Shekou to Casablanca / Tunis | **USD 4,670 / 6,120** | North Africa, 20ft | Forwarder spot card |
+
+## South Asia and the Gulf Carry the Increase
+
+Two core destination groups sit at the expensive end of this market. Shanghai to Jebel Ali at **USD 8,899 per 40ft** is more than double the Shanghai to Rotterdam assessment of **USD 3,994** in the 3 December WCI, and the gap is operational. Hapag-Lloyd reported on 25 November berthing delays of **7 to 10 days at Sohar**, up to 48 hours at Hamad and 48 to 72 hours at upper Gulf terminals, with Jebel Ali limited to ad hoc calls. Transshipment adds days: Drewry measured **108 hours of waiting at Tanjung Pelepas** in week 48 and Hapag-Lloyd put Colombo yard use above **98 percent**. Sea-Intelligence put October schedule reliability at **46.6 percent**, with late vessels averaging **6.34 days** behind plan. A rate card is a ceiling, not a delivery date.
+
+## Chittagong: Congestion Eases but Stays Severe
+
+AIS data updated on 8 December counted **40 container vessel arrivals** at Chittagong over seven days, with **22 of them, 55 percent, staying beyond 48 hours** and a median call of **57 hours**. The port is rated severely congested, an improvement on the 71 percent and 75 hour median of 5 December, yet Chittagong handles more than **90 percent of the sea trade of Bangladesh**, so a two day anchor wait still spreads inland. The port authority is responding. Its chairman said the port and customs already run 24 hours a day, but most stakeholders still deliver only between 9 am and 4 pm. The authority has introduced online billing, electronic delivery orders and a single window called CPA Sky, targets paperless operations by December. The Daily Star reported customs assessment and pre arrival processing are available round the clock.
+
+## The January Re-Cost
+
+Three calendar items belong in the same tender. First, the rate structure: Drewry expects further Asia Europe increases, with Maersk Week 51 at **USD 4,200**, MSC at **USD 5,600**, and peak season surcharges from 14 December of **USD 750 per TEU and USD 1,500 per FEU** to North Europe and up to **USD 2,000** to the Mediterranean. Second, capacity flips in January: December weekly capacity on China to Europe is down **5.6 percent** year on year but January 2027 is up **12.3 percent**. Third, policy: the USTR Section 301 proposal reached the Federal Register on 3 December with tariffs up to **20 percent**, escalating to **40 percent** if talks fail, several China tariff measures expire on **10 January 2027**, the Panama Canal cuts draft to **49 feet from 27 December**, and Gemini carriers confirmed a full Suez return by the first quarter of 2027.
+
+## What Shippers Should Do
+
+Book against the cargo ready date, not the holiday. With Chinese New Year on 6 February, work backwards from the factory closing date and confirm vessel, cutoff and pricing trigger in writing before the 14 December surcharge wall. Request FAK, PSS, war risk, canal and destination charges as separate lines, since Gulf and North Africa base rates already include risk cover. Price dwell into landed cost: with 55 percent of Chittagong arrivals waiting beyond two days and customs assessment historically taking 8 to 10 days, negotiate destination free time and use the new 24 hour clearance window where available. Reserve air capacity for time critical stock, since China to North Europe air reached **USD 5.40 per kg** on 1 December, up 14 percent weekly. Re cost in January, when capacity rises and the tariff and canal rules change.
+
+The peak season did not wait for February. Spider Logistics arranges ocean and air freight from China to Israel, Bangladesh, East Africa and the Middle East, with customs clearance, consolidation and door to door delivery, and helps shippers price the full landed cost rather than the headline number.`
+  },
+  {
     slug: 'imo-net-zero-delay-2029-lng-orders-dec-7-2026',
     title: 'IMO Delays Net Zero to 2029. Shipowners Keep Ordering.',
     excerpt: 'IMO MEPC 85 closed on 4 December without adopting the Net Zero Framework, pushing entry into force to 2029 and reopening fuel intensity targets. Shipowners answered with a wave of LNG dual fuel orders, including 79 alternative fuel ships in November and 296 LNG orders year to date. Drewry WCI rose 7 percent to USD 4,308 on congestion rather than demand, while Chittagong held 71 percent of arrivals beyond 48 hours. Here is what the delay and the order book mean for 2027 contracts from China to Bangladesh, Israel, Africa and the Gulf.',
