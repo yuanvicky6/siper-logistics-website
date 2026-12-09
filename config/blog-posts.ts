@@ -11,6 +11,55 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'tender-season-2027-contract-rates-dec-9-2026',
+    title: 'Spot Rates Set the 2027 Contract Floor. Tenders Slip Into February.',
+    excerpt: 'Xeneta reported this week that short term spot rates from the Far East rose 13.9 percent to North Europe and 17.2 percent to the Mediterranean, with chief analyst Peter Sand saying the peak may still lie ahead. Forwarders told The Loadstar that some 2027 tenders are being pushed to after Chinese New Year. Drewry WCI rose 7 percent to USD 4,308 on 3 December while SCFIS Europe fell 3.8 percent, a gap that leaves room to negotiate. Chittagong AIS data on 8 December rated the port severely congested at 55 percent of arrivals beyond 48 hours, and Durban averaged an eight day wait. Here is what the tender season means for cargo from China to Bangladesh, Israel, Africa and the Gulf.',
+    date: 'December 9, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The 2027 contract season is starting from a market that no longer looks like the one in which most 2026 deals were signed. Xeneta reported this week that short term spot rates from the Far East rose **13.9 percent to North Europe** and **17.2 percent to the Mediterranean**, and chief analyst Peter Sand said the peak may still lie ahead. Forwarders told The Loadstar that some 2027 tenders are being pushed to after Chinese New Year. For cargo from China to Bangladesh, Israel, Africa and the Gulf, the spot market now anchors next year contract talks, and the gap between a published card and a delivered box is the risk.
+
+## Market Snapshot
+
+| Indicator, early December 2026 | Reading | Source |
+|---|---|---|
+| Xeneta XSI, Far East to North Europe | **+13.9 percent weekly** | Xeneta via The Loadstar |
+| Xeneta XSI, Far East to Mediterranean | **+17.2 percent weekly** | Xeneta via The Loadstar |
+| Drewry WCI composite, 3 Dec | **USD 4,308 per 40ft**, +7 percent | Drewry |
+| SCFI, 4 Dec | **3,606.44 points**, +36.9 | Shanghai Shipping Exchange |
+
+## Xeneta Sees the Peak Ahead
+
+Sand split the XSI data into segments, and the divergence is the story. On Far East to Mediterranean, the high mid segment rose **19.7 percent** in a week against **14.2 percent** in the low mid segment. On Far East to North Europe, the high mid segment gained **17.8 percent** against **8.7 percent** at the lower end. The premium part is rising faster, which Sand reads as a sign spot rates have not peaked. His explanation is about certainty rather than volume: in an uncertain market, cargo owners pay more to make sure a box sails. A forwarder quoted by The Loadstar reported no jump in Asia Europe demand, but carriers were releasing space less freely.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Note | Source |
+|---|---|---|---|
+| Shanghai to Rotterdam, 3 Dec | **USD 3,994 per 40ft** | +15 percent | Drewry WCI |
+| Shanghai to Genoa, 3 Dec | **USD 5,577 per 40ft** | +16 percent | Drewry WCI |
+| Shanghai to Mediterranean base port since 9 Oct | **USD 6,064 per 40ft** | +60 percent | Shanghai Shipping Exchange |
+| Maersk Week 51, Asia Europe | **USD 4,200 per 40ft** | Week 50 was 3,620 | Carrier quote |
+| MSC, second half of December | **USD 5,600 per 40ft** | FAK from 15 Dec | Carrier quote |
+
+## Published Rates Are Not the Bill
+
+The headline increases are not the whole transaction. The SCFIS Europe settlement index stood at **2,190.87 points** on 4 December, down **3.8 percent** week on week, and actual deals clustered around **USD 3,600 to 4,000**, below most published cards. Hapag-Lloyd even cut **USD 500** to **USD 4,035 per 40ft** on some Asia Europe business. On surcharges, Maersk raised its Far East to North Europe peak season surcharge to **USD 750 per TEU and USD 1,500 per FEU** from 14 December, Hapag-Lloyd applies **USD 500 per TEU** to North Europe and **USD 750 per TEU** to the Mediterranean from 1 December, and CMA CGM moved its Asia to North Europe surcharge to **USD 800 per TEU** from 14 December. Ask for the base rate, surcharge, effective date and cap as separate lines.
+
+## The 2027 Anchor
+
+Carriers are supporting the spot market while long term deals are priced. December Asia Europe weekly capacity is about **317,900 TEU**, down **5.6 percent** year on year, and Maersk cancelled a blank sailing on AE3 for 15 December. The chief executive of Hapag-Lloyd has said 2027 Asia Europe contract rates will be higher than in 2026. Forwarders expect settlements close to recent spot levels, and some tenders are delayed until after Chinese New Year, which falls on **6 February 2027**. On 25 November, container ships in port held **11.55 million TEU**, or **33.5 percent** of the fleet, with Middle East port calls up **41.4 percent**. Roughly **60 percent** of Asia Europe capacity is back on the Suez route, and Maersk expects a full return by March 2027.
+
+## Destination Pressure Points
+
+The contract floor matters most on the lanes this site serves. Chittagong AIS data updated on 8 December counted **40 container arrivals in seven days**, with **22 of them, 55 percent, beyond 48 hours** and a median call of **57 hours**; the port is rated severely congested. Durban is worse. E-PORTS measured an average **eight day wait** in the week to 1 December, with some vessels waiting **20 days**, and Hapag-Lloyd reported **four to six days** of berth delay at terminal one while the gateway terminal averaged **14 days from arrival to berth**. Transnet opened extra berths and diverted vessels to Ngqura on 18 November, yet industry views put a real recovery at the end of the first quarter of 2027. SINO Shipping put South Africa 40GP at **USD 7,240 to 7,440**, up **13.8 percent**. West Africa moved the other way, with Ghana, Ivory Coast and Togo back to **USD 4,700**, down **23 percent**. On Israel, sea freight held near **USD 2,415 to 2,932 per 40ft** and air to Tel Aviv around **USD 6.39 per kg**, up **20.3 percent**.
+
+## What Shippers Should Do
+
+Separate the contract from the surcharge. Negotiate the 2027 base rate against a named index, then cap surcharge, FAK, war risk and destination charges in writing with clear effective dates. Book to the cargo ready date: with Chinese New Year on 6 February and tenders slipping into February, work backwards from the factory closing date and fix vessel, cutoff and price trigger now. Price dwell into landed cost. With most Chittagong arrivals waiting beyond two days and Durban measured in weeks, buy destination free time before it is needed. Hold a second channel for critical stock. Re cost each lane monthly: West Africa is falling while the Mediterranean is up 60 percent from October, so one global uplift will misprice a portfolio. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, Africa and the Middle East, with customs clearance, consolidation and door to door delivery. Contact our team to quote lane by lane and lock space before the February cutoffs.`,
+  },
+  {
     slug: 'early-lunar-new-year-intra-asia-rates-dec-8-2026',
     title: 'An Early Lunar New Year Pulls the Peak Season Into December',
     excerpt: 'Drewry reported on 3 December that its Intra-Asia Container Index rose 1 percent to USD 1,513 per 40ft, a fourth straight weekly gain, with Shanghai to Jebel Ali up 3 percent to USD 8,899 and Shanghai to Nhava Sheva up 3 percent to USD 3,308. Chinese New Year falls on 6 February 2027, so factory windows are compressed and bookings are moving into December. AIS data on 8 December still rated Chittagong severely congested, with 22 of 40 arrivals waiting over 48 hours, while the port authority pushed for 24 hour clearance and paperless operations by December. SCFI rose 1.03 percent to 3,606.44 on 4 December and Drewry WCI gained 7 percent to USD 4,308. Here is what the early peak means for cargo from China to Bangladesh, Israel, East Africa and the Gulf.',
