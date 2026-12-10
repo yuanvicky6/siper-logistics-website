@@ -11,6 +11,74 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'ghana-tema-bill-of-lading-west-africa-congestion-dec-10-2026',
+    title: 'Ghana Unhooks Delivery From the Bill of Lading. Cargo Owners Take Notice.',
+    excerpt: 'Ghana has separated customs clearance from carrier release at Tema port. From 1 December a container may be delivered without an original bill of lading, and Maersk and CMA CGM have posted customer notices warning of misdelivery risk. AIS data on 10 December rates Lagos Apapa severely congested at 71 percent of arrivals beyond 48 hours, while Maersk raised its week 52 opening to USD 4,510 per FEU. Here is what the change means for cargo from China to West Africa, Bangladesh, Israel and the Gulf.',
+    date: 'December 10, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Ghana has changed the rules at Tema port in a way that matters to anyone shipping into West Africa on documentary collection or open account. From 1 December, a container cleared by customs may be released without an original bill of lading or a carrier release note. Maersk and CMA CGM posted customer notices on 9 December and 4 December, and the Ghana Shipowners and Ship Agents Association held a press conference on 5 December warning of misdelivery and fraud. At the same time, AIS data dated 10 December rates nearby Lagos Apapa severely congested, with 71 percent of arrivals beyond 48 hours. For exporters moving cargo from China to West Africa, the protection of holding the original bill is weakening just as dwell time is rising.
+
+## Market Snapshot
+
+| Indicator, 10 December 2026 | Reading | Source |
+|---|---|---|
+| Maersk week 52 Asia Europe opening | **USD 4,510 per FEU**, +300 | Maersk via Yide Futures |
+| CMA CGM month end online quote | **USD 4,900 per FEU** | CMA CGM via Yide Futures |
+| SCFI composite, 4 Dec | **3,606.44 points**, +36.9 | Shanghai Shipping Exchange |
+| SHAQ composite, week 50 | **USD 5,273 per container** | SHAQ Logistics |
+| Lagos Apapa, 7 day AIS | **71 percent beyond 48 hours** | Hangyun365 AIS |
+
+## What Changed in Tema
+
+The measure is a temporary one from the ministry of finance of Ghana, reference MOF/RPD/RAU/CCP.D1/10/26. It separates carrier release approval from customs clearance. From 1 December, carriers no longer need to process a delivery order through the Ghana Integrated Customs Management System, or ICUMS, before a container leaves the terminal. Customs clearance and duty payment are still required, but the original bill may no longer be presented and the carrier release note may not be issued at all.
+
+The stated reason is congestion. Tema, about 25 kilometres east of Accra, is the largest port in Ghana and a key West African hub. Terminal space is tight, container evacuation is slow and empty return is difficult. Local forwarders report that importers can wait four to five days after customs clearance for the carrier release document.
+
+## Why Carriers Are Pushing Back
+
+CMA CGM stated on 4 December that it has not authorised any terminal operator or third party to deliver cargo without its written consent. The carrier rejects liability for misdelivery, cargo loss, third party claims and related costs from unauthorised release. Ocean freight, demurrage and storage charges remain fully payable, and container detention may continue until the empty box is returned.
+
+On 5 December, the Ghana Shipowners and Ship Agents Association warned that the change increases the risk of wrong delivery, fraud and legal disputes, and has submitted objections to the ministry calling for further consultation. Maersk and CMA CGM followed with customer notices on 9 December and 4 December. The practical effect is that a seller holding an original bill no longer has a reliable handbrake once customs clearance is complete.
+
+## West African Ports Are Already Full
+
+Congestion is not limited to Tema. AIS data updated on 10 December at 03:16 shows the following dwell patterns across the region and on the Bangladesh lane.
+
+| Port, 7 day AIS to 10 Dec | Arrivals | Beyond 48 hours | Median dwell | Status |
+|---|---|---|---|---|
+| Lagos Apapa, Nigeria | **17 vessels** | **12, 71 percent** | **53 hours** | Severe |
+| Alexandria, Egypt | **29 vessels** | **16, 55 percent** | **67 hours** | Severe |
+| Djibouti, Red Sea | **19 vessels** | **6, 32 percent** | **29 hours** | Moderate |
+| Chittagong, Bangladesh | **Around 40 arrivals** | **Over half beyond 48 hours** | **About 57 hours** | Severe |
+
+Source: Hangyun365 AIS port data, 10 December. Chittagong follows the AIS reading reported earlier this week.
+
+## Trade Lane Rates
+
+Carrier quotes valid around 10 December show the level at which cargo is being booked.
+
+| Lane | Indicative level | Source |
+|---|---|---|
+| Shanghai to Rotterdam, week 52 | **USD 4,510 per FEU** | Maersk opening |
+| Shanghai to Genoa, month end | **USD 4,900 per FEU** | CMA CGM online |
+| Nansha to Ashdod, Israel, 40GP | **USD 7,242** | Worldport quote, valid to 14 Dec |
+| Nansha to Damietta, Egypt, 40GP | **USD 7,442** | Worldport quote, valid to 14 Dec |
+| Shenzhen to Dammam, Gulf, 40GP | **USD 12,710** | Worldport quote, valid to 10 Dec |
+| China to Dubai, air freight | **CNY 68 per kg** | Guangzhou Shenglin, 10 Dec |
+
+## What Shippers Should Do
+
+First, review terms of sale on West Africa business. On documentary collection or open account, an original bill is no longer a dependable control. Consider a letter of credit with a bank undertaking, or secure payment before customs clearance.
+
+Second, confirm the release process with your forwarder before the vessel arrives. Ask whether ICUMS clearance will trigger physical release at Tema and whether your carrier has issued a written instruction to the terminal.
+
+Third, budget for dwell. With 71 percent of arrivals at Lagos Apapa beyond 48 hours and a 53 hour median, demurrage and detention exposure is real. Book empty return slots early and keep documentation complete.
+
+Fourth, lock space ahead of the January peak. Maersk has raised its week 52 opening by 300 dollars and CMA CGM is quoting 4,900 dollars, while the SHAQ composite stands at 5,273 dollars. If your cargo is moving from China to Bangladesh, Israel, Africa or the Gulf, contact Spider Logistics for a landed cost that includes clearance, delivery and a realistic dwell allowance.`,
+  },
+  {
     slug: 'tender-season-2027-contract-rates-dec-9-2026',
     title: 'Spot Rates Set the 2027 Contract Floor. Tenders Slip Into February.',
     excerpt: 'Xeneta reported this week that short term spot rates from the Far East rose 13.9 percent to North Europe and 17.2 percent to the Mediterranean, with chief analyst Peter Sand saying the peak may still lie ahead. Forwarders told The Loadstar that some 2027 tenders are being pushed to after Chinese New Year. Drewry WCI rose 7 percent to USD 4,308 on 3 December while SCFIS Europe fell 3.8 percent, a gap that leaves room to negotiate. Chittagong AIS data on 8 December rated the port severely congested at 55 percent of arrivals beyond 48 hours, and Durban averaged an eight day wait. Here is what the tender season means for cargo from China to Bangladesh, Israel, Africa and the Gulf.',
