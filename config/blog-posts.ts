@@ -11,6 +11,65 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'suez-return-european-congestion-wci-dec-11-2026',
+    title: 'Suez Return Clogs European Ports. Asia Europe Rates Climb Again.',
+    excerpt: 'Drewry lifted its World Container Index for a second straight week to USD 4,358 per FEU on 10 December, as vessels returning through Suez overlap with Cape of Good Hope arrivals and clog European ports. Asia Europe rates rose while transpacific fell, and Chittagong AIS showed 70 percent of arrivals beyond 48 hours. Here is what the two speed December market means for cargo from China to Israel, Bangladesh, the Gulf and Africa.',
+    date: 'December 11, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Drewry raised its World Container Index for a second straight week on 10 December, and the reason is not a demand boom across the whole market. It is a routing problem. Vessels returning through the Suez Canal are arriving at European ports at the same time as ships finishing the longer Cape of Good Hope diversion, and the overlap is stretching berth windows and cutting effective capacity. The benchmark index edged up 1 percent to USD 4,358 per 40ft container, while transpacific rates fell. For shippers moving cargo from China to Europe, the Middle East, Bangladesh and Africa, December is shaping into a two speed market where the lane you book matters more than the headline number.
+
+## Market Snapshot
+
+| Indicator, 10 December 2026 | Reading | Source |
+|---|---|---|
+| Drewry WCI composite | **USD 4,358 per FEU**, +1 percent week, +123 percent year | Drewry World Container Index |
+| Shanghai to Rotterdam | **USD 4,244 per FEU**, +6 percent | Drewry WCI |
+| Shanghai to Genoa | **USD 5,793 per FEU**, +4 percent | Drewry WCI |
+| Shanghai to Los Angeles | **USD 6,523 per FEU**, -3 percent | Drewry WCI |
+| Shanghai to New York | **USD 7,386 per FEU**, flat | Drewry WCI |
+| Intra Asia container index | **USD 1,525**, record high, +115 percent year | Drewry, 10 December |
+| Chittagong 7 day AIS, 11 December | **70 percent beyond 48 hours** | Hangyun365 AIS |
+
+## The Suez Paradox
+
+Drewry warns that the primary risk from an accelerated return to the Suez route is the concentration of vessel arrivals at major European ports. Ships on the shorter canal routing now overlap with vessels completing Cape of Good Hope voyages, and the result is disruption to schedules, tighter space and higher spot rates. This is the opposite of the relief that many shippers expected from a reopened canal. Drewry expects rates to rise further in the coming weeks.
+
+The capacity picture supports that view. Asia Europe has two blank sailings announced for next week, up from one this week, while the transpacific holds at six. Across the five weeks from 7 December to 10 January, carriers have cancelled 37 of 723 scheduled sailings, a 5.1 percent blank rate. Average vessel wait at Shanghai is **44 hours**, against 24 hours a year earlier. Offered capacity is still running 9.6 percent above 2025 levels year to date, against projected demand growth of 2.3 percent, which leaves carriers with a strong incentive to defend rates through schedule management.
+
+## Carrier Advisories for Mid December
+
+Maersk applies a peak season surcharge of **USD 1,500 per FEU** on Far East to North Europe and **USD 2,000 per FEU** on Far East to the Mediterranean from 14 December. CMA CGM sets **USD 800 per TEU** on Asia to North Europe from 14 December for deals valid beyond 30 days. Maersk has also issued an advisory for a further Far East to Europe increase on 4 January 2027. These are announced surcharge levels and are not necessarily additive to current all in spot rates.
+
+## Trade Lanes From China
+
+| Destination | Indicative spot, 40ft | Basis |
+|---|---|---|
+| Ashdod or Haifa, Israel | **USD 6,472 per 40HQ**, Shekou | Shipper Union spot list |
+| Ashdod, Israel | **USD 7,242 per 40GP**, Nansha | Worldport, valid 14 December |
+| Damietta, Egypt | **USD 7,442 per 40GP**, Nansha | Worldport, valid 14 December |
+| Dammam, Saudi Arabia | **USD 12,710 per 40HQ**, Shenzhen | Worldport, valid 10 December |
+| Jebel Ali, UAE | **USD 8,400 to 9,600**, Nansha | Shipper Union spot list |
+| Jeddah, Saudi Arabia | **USD 5,600 to 8,100**, Nansha | Shipper Union spot list |
+| Mombasa, Kenya | **USD 3,300 to 4,400**, Nansha | Shipper Union spot list |
+| Dar es Salaam, Tanzania | **USD 3,400 to 4,600**, Nansha | Shipper Union spot list |
+
+The Shanghai Shipping Exchange weekly report for 28 November to 4 December put Persian Gulf rates at **USD 6,961 per TEU**, up 2.6 percent, while US West and US East fell 4.2 percent and 2.0 percent. The divergence is the story of the month.
+
+## Bangladesh, Israel, Africa and the Gulf
+
+AIS data from Hangyun365 dated 11 December rates Chittagong severely congested. Of 37 container vessels arriving over the previous seven days, 26, or 70 percent, stayed beyond 48 hours, with a median stay of 59 hours. The port handles more than 90 percent of the maritime trade of Bangladesh. The week 50 market report notes that mainstream carriers keep cutting sailings, textile volumes are heavy, space for non textile cargo is poor and rates are moving up, with weight limits on high cube boxes.
+
+On the Israel lane, Ashdod and Haifa quotes sit in a wide band, and carriers are pushing increases into the contract renewal season. Middle East space stays tight as destination port congestion raises operating costs, with some carriers adding around USD 300 per container each week. Across East Africa, new capacity has eased the earlier shortage and rates are broadly stable into late December, while South Africa volumes are easing and spot options are more plentiful.
+
+## What Shippers Should Do
+
+Reconfirm any Asia Europe quote against the sailing date, because mid December FAK increases and surcharges are landing on top of a rising index. For Bangladesh, book early and allow for high cube weight limits and longer dwell at Chittagong. For Israel and Gulf cargo, compare direct and transhipment options, since the spread between spot lists is wide. Where timelines allow, the softer transpacific and South Africa markets offer more negotiating room than Europe.
+
+Talk to the team at Spider Logistics for a rate check on China to Chittagong, Ashdod, Jebel Ali, Durban or Lagos. We combine ocean freight, customs clearance and door to door delivery, so your December cargo moves on a confirmed sailing rather than a guess.`,
+  },
+  {
     slug: 'ghana-tema-bill-of-lading-west-africa-congestion-dec-10-2026',
     title: 'Ghana Unhooks Delivery From the Bill of Lading. Cargo Owners Take Notice.',
     excerpt: 'Ghana has separated customs clearance from carrier release at Tema port. From 1 December a container may be delivered without an original bill of lading, and Maersk and CMA CGM have posted customer notices warning of misdelivery risk. AIS data on 10 December rates Lagos Apapa severely congested at 71 percent of arrivals beyond 48 hours, while Maersk raised its week 52 opening to USD 4,510 per FEU. Here is what the change means for cargo from China to West Africa, Bangladesh, Israel and the Gulf.',
