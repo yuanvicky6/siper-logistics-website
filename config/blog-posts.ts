@@ -11,6 +11,60 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'hormuz-tanker-attacks-gulf-rates-scfi-dec-12-2026',
+    title: 'Hormuz Tanker Attacks Push Brent Past 90. Gulf Freight Follows.',
+    excerpt: 'Brent closed above USD 90 a barrel on 8 December after tankers hit mines in the Strait of Hormuz, and the risk is now in container pricing. The SCFI jumped 3.03 percent to 3,715.63 on 11 December, a year high led by Europe and the Mediterranean, while Persian Gulf rates rose 5.2 percent and US West Coast rates slipped. Here is what the Middle East risk premium means for cargo from China to Israel, the Gulf, East Africa and Bangladesh.',
+    date: 'December 12, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Brent crude closed above USD 90 a barrel on 8 December after a new wave of tanker attacks around the Strait of Hormuz, and the risk is now feeding into container prices on the lanes out of China. The Shanghai Containerized Freight Index climbed 3.03 percent to 3,715.63 on 11 December, its highest reading in a year, with Europe and the Mediterranean doing most of the work while US West Coast rates slipped. For shippers moving cargo from China to Israel, the Gulf, East Africa and Bangladesh, the message is that geopolitics has rejoined capacity and congestion as a live pricing factor.
+
+## Market Snapshot
+
+| Indicator, 11 December 2026 | Reading | Source |
+|---|---|---|
+| SCFI composite | **3,715.63 points**, +3.03 percent, year high | Shanghai Shipping Exchange |
+| Shanghai to Europe, 40ft | **USD 4,707 per FEU**, +15.85 percent | SCFI |
+| Shanghai to Mediterranean, 40ft | **USD 6,639 per FEU**, +9.48 percent | SCFI |
+| Shanghai to Persian Gulf | **USD 7,325 per TEU**, +5.2 percent | SCFI |
+| Shanghai to US West Coast, 40ft | **USD 5,899 per FEU**, -3.15 percent | SCFI |
+| Brent crude, 8 December | **USD 90.75 per barrel**, +0.96 percent | CME, via CLS |
+| Chittagong AIS, 11 December | **70 percent beyond 48 hours** | AIS port data |
+
+## Hormuz Risk Returns to the Freight Equation
+
+CLS and OilPrice reported that three tankers hit mines and caught fire in the strait on 7 December, followed by two more the next day, while Qatar condemned an attack on its LNG carrier Umm Al Salal. Brent settled at USD 90.75 a barrel on 8 December, up 0.96 percent. UKMTO has logged 156 vessel damage reports in the Persian Gulf since the conflict began. Yet flows have not stopped. Around 40 tankers carrying some 16 million barrels passed through on 7 December, and Middle East loadings in November held above 80 percent of pre conflict levels. That gap between physical flow and perceived risk is where war risk premiums and higher freight quotes live. Iran says the waterway will not fully reopen until its demands are met, so insurers keep repricing the lane weekly.
+
+## A Year High, Driven by Europe and the Gulf
+
+The SCFI added 109.19 points to 3,715.63 on 11 December, surpassing the 2026 peak of 3,687.83 set on 18 September. Shanghai to Europe jumped 15.85 percent, or USD 644, to USD 4,707 per 40ft, and Shanghai to the Mediterranean gained 9.48 percent, or USD 575, to USD 6,639. The Persian Gulf leg rose 5.2 percent to USD 7,325 per TEU, the reading most relevant to Gulf and Red Sea bookings. The transpacific split again: Shanghai to the US West Coast fell 3.15 percent to USD 5,899, while Shanghai to the US East Coast edged up 0.23 percent to USD 8,115, a USD 2,216 spread. The China Containerized Freight Index rose 1.7 percent to 1,917.29. Drewry World Container Index, published a day earlier, was up a gentler 1 percent at USD 4,358 per 40ft.
+
+Carriers are protecting that momentum into January. Maersk opened week 52 at USD 4,500 with no discount and circulated a January target of USD 5,500. CMA CGM applies a USD 4,600 FAK plus a USD 800 per TEU peak surcharge from 14 December, while OOCL quotes around USD 5,000 and MSC targets USD 5,600. Week 50 planned capacity was just 270,000 TEU, and Europe line futures closed at 3,484 points on 10 December, up 2.97 percent.
+
+## Suez Transits Hit a One Year High
+
+Drewry Red Sea Diversion Tracker, updated on 8 December, counted 68 containerships through the canal in the week to 6 December, a one year high and 162 percent above the same week of 2025. The three week average of 62 transits is 15 percent higher than the prior three weeks, while Cape of Good Hope diversions fell to 110, down 20 percent. Freightos estimates about two thirds of Asia Europe capacity is already back on the canal route, and Maersk aims to switch all 11 Asia Europe loops by 14 January 2027. More capacity on a shorter route sounds like relief, but the near term effect is congestion at European terminals as canal and Cape arrivals overlap, which keeps European rates climbing.
+
+## Trade Lanes From China
+
+| Destination | Indicative spot | Basis |
+|---|---|---|
+| Ashdod or Haifa, Israel | **USD 6,472 per 40HQ** | Shekou spot list |
+| Ashdod, Israel | **USD 7,242 per 40GP** | Nansha, valid 14 December |
+| Jebel Ali, UAE | **USD 8,400 to 9,600** | Nansha spot list |
+| Dammam, Saudi Arabia | **USD 12,710 per 40HQ** | Shenzhen spot list |
+| Jeddah, Saudi Arabia | **USD 5,600 to 8,100** | Nansha spot list |
+| Mombasa, Kenya | **USD 3,300 to 4,400** | Nansha spot list |
+| Dar es Salaam, Tanzania | **USD 3,400 to 4,600** | Nansha spot list |
+
+Demand underneath the Israel lane stays firm. Israel Central Bureau of Statistics figures reported on 19 November put Chinese imports at USD 14.6 billion in the first ten months of 2026, up 22.6 percent, with October alone at USD 1.39 billion, up 25.1 percent. China is now the largest source of goods for Israel. Chinese built vehicles took 46.5 percent of new car deliveries in the first nine months, keeping demand for frame containers and roll on roll off space high.
+
+## What Shippers Should Do
+
+First, treat Gulf quotes as risk inclusive and ask carriers whether war risk and peak surcharges are embedded. Second, book Israel and Red Sea space early, because the January increase letters are already public and the Suez return is adding terminal delays rather than removing them. Third, buffer transit time on East Africa and Bangladesh cargo: Chittagong AIS data on 11 December still rated the port severely congested, with 70 percent of arrivals beyond 48 hours and a median call near 59 hours. Finally, keep an air freight option ready when the sea lane tightens. Spider Logistics books ocean and air freight from China to Israel, the Gulf, East Africa and Bangladesh, with customs clearance and door to door delivery. Contact our team for a lane specific quote and a realistic transit plan.`,
+  },
+  {
     slug: 'suez-return-european-congestion-wci-dec-11-2026',
     title: 'Suez Return Clogs European Ports. Asia Europe Rates Climb Again.',
     excerpt: 'Drewry lifted its World Container Index for a second straight week to USD 4,358 per FEU on 10 December, as vessels returning through Suez overlap with Cape of Good Hope arrivals and clog European ports. Asia Europe rates rose while transpacific fell, and Chittagong AIS showed 70 percent of arrivals beyond 48 hours. Here is what the two speed December market means for cargo from China to Israel, Bangladesh, the Gulf and Africa.',
