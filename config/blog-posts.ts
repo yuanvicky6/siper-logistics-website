@@ -11,6 +11,69 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'global-port-congestion-africa-waits-dec-14-2026',
+    title: '3.56 Million TEU Sits at Anchor. Africa Waits the Longest.',
+    excerpt: 'Linerlytica counted 3.56 million TEU of ship capacity waiting to berth on 8 December, 10.2 percent of the global fleet, with the longest queues in Africa. Everstream put Dar es Salaam waits at 8.7 days and Durban at 8, and Transnet declared force majeure across five terminals after a cyberattack. Drewry WCI held at USD 4,358. Here is what the congestion means for cargo from China to Africa, Israel, the Gulf and Bangladesh.',
+    date: 'December 14, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `A record share of the world container fleet is sitting at anchor. Linerlytica reported on 8 December that 3.56 million TEU was waiting to berth, 10.2 percent of the global fleet, with the longest queues in Africa. Clarksons Research director Steve Gordon said this week that geopolitical disruption and record rerouted volumes are pushing delays back toward pandemic levels. For shippers moving goods from China to Africa, the Middle East, Israel and Bangladesh, the effect is longer transit and tighter space just as the pre Lunar New Year rush begins.
+
+## Market Snapshot
+
+| Indicator, December 2026 | Reading | Source |
+|---|---|---|
+| Global capacity waiting to berth | **3.56 million TEU**, 10.2 percent of fleet | Linerlytica, 8 December |
+| August 2026 congestion peak | **4.31 million TEU** record | Linerlytica |
+| Dar es Salaam average wait | **8.7 days** | Everstream Analytics |
+| Durban average wait | **8 days** | Everstream Analytics |
+| Transnet container terminals | **5 affected**, force majeure declared | Transnet, 6 December |
+| Drewry WCI, 10 December | **USD 4,358 per 40ft**, +1 percent | Drewry |
+| Chittagong AIS, 13 December | **67 percent beyond 48 hours**, 70 hours median | AIS port data |
+
+## A Tenth of the Fleet Is Waiting
+
+Linerlytica counted 3.56 million TEU in port queues on 8 December, 10.2 percent of the world fleet. That is down from the all time high of 4.31 million TEU in August 2026, but close to the 4 million TEU peak of the 2022 pandemic. That older peak was 15.7 percent of a smaller fleet, so the tonnage tied up now is larger in absolute terms. The orderbook adds pressure: Linerlytica put newbuilding orders at a record 16.8 million TEU, 48.1 percent of the existing fleet, so more ships arrive at terminals already short of berth space. Linerlytica expects supply to stay tight until Chinese New Year, then loosen from February 2027 as demand fades and alliances return to Suez.
+
+## Africa Carries the Longest Waits
+
+Everstream Analytics latest port congestion report puts African gateways at the top of the delay table:
+
+| Port | Average vessel wait |
+|---|---|
+| Dar es Salaam, Tanzania | **8.7 days** |
+| Durban, South Africa | **8 days** |
+| Beira, Mozambique | **6.9 days** |
+| Tema, Ghana | **5.35 days** |
+| Conakry, Guinea | **4.25 days** |
+| Pointe Noire, Congo | **3.7 days** |
+
+Dar es Salaam is the gateway for Tanzania and landlocked markets beyond it. An 8.7 day roadstead wait rewrites any transit promise built on a published schedule. Durban carries equipment failures, landside congestion and severe weather on top of the queue. Across Southeast Asia, forwarders flagged Laem Chabang, Jakarta and Manila in early December, with Laem Chabang the worst, while secondary ports fill as carriers skip main hubs. Drewry found average waits in the first seven months of 2026 nearly doubled against 2019, and time in port per call rose 31 percent.
+
+## A Cyberattack Compounds Durban
+
+Transnet Port Terminals declared force majeure on 6 December after malware was detected on its Navis terminal operating system on 4 December. All five state run container terminals were affected. Systems were isolated as a precaution and no data breach was confirmed. The independent Durban Gateway Terminal runs on a separate system and was not hit, but it still faces a backlog averaging 17.2 days, according to the South African Association of Freight Forwarders. About 20 vessels waited off Durban and 12 off Ngqura. Transnet is restoring access in stages, prioritizing reefer containers, with no firm date for full recovery. Backlogs were expected to run into January. South African health officials said 30 containers of medicine, including antibiotics, were held at the ports. For cargo bound for South Africa and inland markets, this is a second delay layer on the berth queue.
+
+## Trade Lanes From China
+
+| Destination | Indicative spot | Basis |
+|---|---|---|
+| Ashdod or Haifa, Israel | **USD 6,572 per 40HQ** | Shekou spot list |
+| Jebel Ali, UAE | **USD 8,400 to 9,600** | Nansha spot list |
+| Jeddah, Saudi Arabia | **USD 5,600 to 8,100** | Nansha Red Sea list |
+| Mombasa, Kenya | **USD 3,300 to 4,400** | Nansha spot list |
+| Dar es Salaam, Tanzania | **USD 3,400 to 4,600** | Nansha spot list |
+| Durban, South Africa | **USD 5,100 to 7,200** | Base port list |
+| Chittagong, Bangladesh | **USD 3,500 per 40HC** | Ningbo, 16 December |
+
+Rates are holding on tight space rather than booming demand. Drewry World Container Index rose 1 percent to USD 4,358 per 40ft on 10 December, its second weekly gain, with Shanghai to Rotterdam up 6 percent and Shanghai to Genoa up 4 percent. Mediterranean pricing is firmer: MSC raises its Far East Mediterranean FAK from USD 6,500 to USD 7,500 per FEU on 15 December, CMA CGM quotes USD 6,700 to 6,800, and Hapag Lloyd lists USD 6,600. Maersk lifts its Mediterranean peak surcharge from USD 750 per 20ft to USD 1,500 to 2,000 per 40ft on 14 December, which flows through to Israel bookings at Ashdod and Haifa.
+
+## What Shippers Should Do
+
+First, build congestion days into any quote for East and Southern Africa. An 8.7 day wait at Dar es Salaam or an 8 day wait at Durban will erase the free time on most demurrage terms. Second, ask whether the destination terminal is on the independent system or the Transnet network, because the recovery timetable differs. Third, book Israel and Mediterranean space before the 15 December FAK increase, and confirm the surcharge in writing. Fourth, check Chittagong status before committing: AIS data on 13 December showed 42 arrivals in seven days, 28 of them, or 67 percent, beyond 48 hours, with a median call of 70 hours and 11 more vessels due. Spider Logistics books ocean and air freight from China to Africa, the Middle East, Israel and Bangladesh, with customs clearance and door to door delivery. Contact our team for a lane specific rate and a transit plan that reflects current port conditions.`,
+  },
+  {
     slug: 'hormuz-tanker-attacks-gulf-rates-scfi-dec-12-2026',
     title: 'Hormuz Tanker Attacks Push Brent Past 90. Gulf Freight Follows.',
     excerpt: 'Brent closed above USD 90 a barrel on 8 December after tankers hit mines in the Strait of Hormuz, and the risk is now in container pricing. The SCFI jumped 3.03 percent to 3,715.63 on 11 December, a year high led by Europe and the Mediterranean, while Persian Gulf rates rose 5.2 percent and US West Coast rates slipped. Here is what the Middle East risk premium means for cargo from China to Israel, the Gulf, East Africa and Bangladesh.',
