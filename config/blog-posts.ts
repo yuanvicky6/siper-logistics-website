@@ -11,6 +11,65 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'demand-growth-9-percent-rates-february-dec-15-2026',
+    title: 'Demand Grows 9 Percent. The High Rates Last Until February.',
+    excerpt: 'DHL Global Forwarding reported 9 percent year on year ocean demand growth in December and expects high rates to hold until the Lunar New Year in February 2027. SCFI hit 3,715.63, Shanghai to Rotterdam spot rose 75 percent from November, and Maersk targets USD 5,500 per 40ft in January. Here is what a longer, demand led rate window means for cargo from China to Africa, the Middle East, Israel and Bangladesh.',
+    date: 'December 15, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Global container demand grew 9 percent year on year in December, stronger than expected, and DHL Global Forwarding now expects ocean rates to stay elevated until the Lunar New Year in February 2027. The driver has shifted. It is no longer only about blocked berths and rerouted ships; cargo volumes themselves are rising, with European bookings rebuilding and auto and battery shipments leading the way. For shippers moving goods from China to Africa, the Middle East, Israel and Bangladesh, the message is a longer window of high rates, then a likely soft patch once the holiday and Ramadan pass.
+
+## Market Snapshot
+
+| Indicator, December 2026 | Reading | Source |
+|---|---|---|
+| Global ocean demand growth | **+9 percent year on year** | DHL Global Forwarding, December report |
+| Fleet held by congestion | **over 10 percent, about 3.6 million TEU** | DHL Global Forwarding |
+| SCFI, 11 December | **3,715.63 points**, +3 percent, third weekly gain | Shanghai Shipping Exchange |
+| Drewry WCI, 10 December | **USD 4,358 per 40ft**, +1 percent | Drewry |
+| Shanghai to Rotterdam spot, low end | **USD 4,606 per FEU**, +75 percent from November | Cailian Press, 12 December |
+| Maersk January target | **USD 5,500 per 40ft** from 4 January | Xinhua Finance |
+| High rate window | **through February 2027** | DHL Global Forwarding |
+
+## A Demand Surprise, Not Just Tight Space
+
+DHL Global Forwarding December ocean market report put global seaborne demand growth at 9 percent year on year, ahead of earlier expectations, and said the peak season was stronger than forecast. The report notes that more than 10 percent of the world container fleet, roughly 3.6 million TEU, remains tied up by port congestion, which keeps effective capacity tight even as volumes climb.
+
+Kuehne and Nagel Greater China ocean logistics head Freddie Fu told Cailian Press on 12 December that European route bookings have picked up markedly since the start of December, with some carriers close to or at full capacity in the coming weeks. Automobile and new energy supply chain cargo stands out, and battery shipments show clear demand. That changes the nature of the squeeze. Earlier this year rates rose mainly because ships could not berth on schedule. Now there is genuine cargo competing for the space that remains.
+
+Yang Ming said at its 11 December investor conference that pre holiday demand should support both volumes and rates, and that 2027 Europe contract prices are likely to be higher than in 2026.
+
+## The Rate Ladder Into February
+
+The numbers confirm a market being pushed higher step by step. The Shanghai Containerized Freight Index reached 3,715.63 points on 11 December, up 109.19 points or 3 percent, its third straight weekly gain. Far East to Europe rose 13 percent to USD 2,969 per TEU, and Far East to the Mediterranean gained 10 percent to USD 4,875 per TEU. The transpacific split, with US West Coast down 3 percent to USD 5,899 per FEU and US East Coast up 0.2 percent to USD 8,115, shows this is a Europe led move.
+
+Drewry World Container Index held at USD 4,358 per 40ft on 10 December, its second weekly increase, with Shanghai to Rotterdam up 6 percent and Shanghai to Genoa up 4 percent. Cailian Press reported that the lowest quoted spot rate on Shanghai to Rotterdam climbed from USD 2,635 per FEU in November to USD 4,606 on 11 December, a gain of about 75 percent.
+
+Carriers are setting the next step. Xinhua Finance reported that Maersk plans to lift its 40ft rate to USD 5,500 from 4 January 2027, after an increase to USD 4,500 for late December. The gap between that target and this week spot reading is the premium shippers are being asked to pay for certainty.
+
+## Trade Lanes From China
+
+| Destination | Indicative spot, December | Basis |
+|---|---|---|
+| Ashdod or Haifa, Israel | **USD 5,489 to 7,178 per 40ft** | Shanghai Mediterranean, 15 to 31 December |
+| Jebel Ali, UAE | **USD 8,400 to 9,600** | Nansha or Shekou spot list |
+| Jeddah, Saudi Arabia | **USD 5,600 to 8,100** | Nansha Red Sea list |
+| Mombasa, Kenya | **USD 3,300 to 4,400** | Nansha spot list |
+| Dar es Salaam, Tanzania | **USD 3,400 to 4,600** | Nansha spot list |
+| Chittagong, Bangladesh | **67 percent beyond 48 hours** | AIS port data, 13 December |
+
+European gates stay busy. Flexport 11 December update put average waiting time at London Gateway at about 4 days and at Rotterdam at about 2 days, with Antwerp and Hamburg still carrying yard and landside pressure. Chittagong remains severely congested: AIS data on 13 December showed 42 arrivals in seven days, 28 of them, or 67 percent, beyond 48 hours, with a median call of 70 hours and 11 more vessels due. The port handles over 90 percent of Bangladesh seaborne trade, so delays there pass straight into inland costs.
+
+## The Other Side of February
+
+The same outlook that lifts the rate horizon also flags the turn. Yang Ming said demand may slow after the holiday, citing the Lunar New Year, Ramadan and the traditional first quarter lull. For cargo planners this means two distinct windows. The first, now through February, is about securing space before each carrier increase lands. The second, from late February into March, may offer a softer market for shipments that can wait.
+
+## What Shippers Should Do
+
+First, budget for the higher rate window rather than expecting a December fall; book Israel and Mediterranean space before the 15 December and 4 January increases and confirm surcharges in writing. Second, if cargo is flexible, price both a pre holiday sailing and a post holiday one, since the second may price below the first once Ramadan demand fades. Third, add congestion days to any Bangladesh or East Africa quote and check Chittagong status before committing. Spider Logistics books ocean and air freight from China to Africa, the Middle East, Israel and Bangladesh, with customs clearance and door to door delivery. Contact our team for a lane specific rate and a plan matched to your loading date.`,
+  },
+  {
     slug: 'global-port-congestion-africa-waits-dec-14-2026',
     title: '3.56 Million TEU Sits at Anchor. Africa Waits the Longest.',
     excerpt: 'Linerlytica counted 3.56 million TEU of ship capacity waiting to berth on 8 December, 10.2 percent of the global fleet, with the longest queues in Africa. Everstream put Dar es Salaam waits at 8.7 days and Durban at 8, and Transnet declared force majeure across five terminals after a cyberattack. Drewry WCI held at USD 4,358. Here is what the congestion means for cargo from China to Africa, Israel, the Gulf and Bangladesh.',
