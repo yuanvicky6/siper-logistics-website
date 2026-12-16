@@ -11,6 +11,77 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'schedule-reliability-collapse-rates-climb-dec-16-2026',
+    title: 'Only 6 Percent Arrive on Time. The Rates Keep Climbing.',
+    excerpt: 'Xeneta reports just 6.4 percent of Far East to North Europe ships arrived on time in December, down from 38.2 percent in June, while spot rose 3.5 percent to USD 4,043 per FEU. A six percent service at peak prices. Here is what the reliability collapse means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
+    date: 'December 16, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Only 6.4 percent of container ships from the Far East to North Europe arrived on time in December, down from 38.2 percent in June, according to Xeneta. Yet spot rates on that lane rose 3.5 percent in a single week to USD 4,043 per FEU. Shippers are paying more for a service that arrives less reliably. For cargo moving from China to Africa, the Middle East, Israel and Bangladesh, where each transshipment adds a chance to miss a connection, reliability now matters as much as the rate.
+
+## Market Snapshot
+
+| Indicator, December 2026 | Reading | Source |
+|---|---|---|
+| Far East to North Europe on time arrivals | **6.4 percent** in December to date, vs 38.2 percent in June | Xeneta, 11 December |
+| Far East to North America on time arrivals | **19.6 percent**, vs 52.7 percent in March | Xeneta |
+| Average delay, Far East to North Europe | **6.6 days**, down from 9.9 days in September | Xeneta |
+| Spot, Far East to North Europe | **USD 4,043 per FEU**, +3.5 percent weekly | Xeneta, 10 December |
+| Spot, Far East to Mediterranean | **USD 6,246 per FEU**, +1.1 percent weekly | Xeneta |
+| Mid December Mediterranean view | could threaten **USD 7,000 per FEU**, a 2026 high | Peter Sand, Xeneta |
+| Shanghai to Europe, 15 December | **USD 1,029 per TEU**, +11.2 percent | Shanghai Shipping Exchange |
+
+## A Six Percent Service at Peak Prices
+
+The Xeneta ocean update published on 11 December put on time arrivals on the Far East to North Europe trade at 6.4 percent for December to date, against 38.2 percent in June and 3.6 percent in November. Roughly one ship in sixteen on that lane turns up when it was meant to. On Far East to North America the figure is 19.6 percent, versus 52.7 percent in March.
+
+Peter Sand, Xeneta chief analyst, said rates are only half the story. Shippers pay more while receiving a markedly worse service. He warned that reliability cannot be repaired overnight from such low levels and that poor schedule performance will run well into 2027.
+
+The number uses a strict test. Xeneta counts a ship as on time only if it arrives within one calendar day of the schedule the carrier first published, the timetable planned around at booking. Other trackers use looser baselines: Sea-Intelligence put global reliability at 46.6 percent for October, its lowest since September 2022. Both point down.
+
+## Rates Climb Into Mid December
+
+While service deteriorated, prices moved the other way. Xeneta average spot rates on 10 December were USD 4,043 per FEU to North Europe, up 3.5 percent on the week, and USD 6,246 to the Mediterranean, up 1.1 percent. Transpacific trades softened to USD 6,995 to the US West Coast and USD 9,525 to the East Coast. Sand expects smaller mid December increases into Europe, but Mediterranean spot could still threaten USD 7,000 per FEU and set a 2026 high.
+
+Shanghai Shipping Exchange data showed Shanghai exports to Mediterranean basic ports at USD 1,569 per TEU on 15 December, up 13.1 percent. The SCFIS Europe index reached 2,268.88 on 14 December, up 3.56 percent. Carrier online quotes on 15 December ran from USD 5,000 per 40ft at Maersk to USD 6,006 at ONE, with MSC at 5,240, CMA CGM at 5,475 and OOCL at 5,904, according to GF Futures.
+
+Suez transits have recovered to more than half of pre crisis levels, yet carriers keep stacking surcharges. MSC raised Far East FAK rates to North Africa from 15 December to USD 9,500 per 40ft for Libya and Tunisia, before separate carbon and canal charges. A ZIM Mediterranean service was reported to nearly double early January prices, reaching USD 6,800 per FEU to Haifa and USD 7,000 to Ashdod.
+
+## Indicative Rates From China
+
+| Lane, mid December 2026 | Indicative rate | Source |
+|---|---|---|
+| Shekou to Ashdod or Haifa | **USD 6,472 per 40HQ** | Regional forwarder sheet, 10 December |
+| Yiwu to Haifa or Ashdod | **USD 6,300 per 40HQ**, valid to 19 December | Souyunfei, updated 16 December |
+| Nansha to Jebel Ali | **USD 8,350 to 9,550 per 40ft** | Regional rate sheet |
+| Nansha to Jeddah | **USD 5,600 to 8,100 per 40ft** | Red Sea direct sheet |
+| Nansha to Mombasa | **USD 3,300 to 4,400 per 40ft** | Regional rate sheet |
+| Nansha to Dar es Salaam | **USD 3,400 to 4,600 per 40ft** | Regional rate sheet |
+| Nansha to Chittagong | **USD 5,310 per 40HQ** | Worldport, valid to 19 December |
+
+Chittagong remains the slowest node on the Bangladesh lane. AIS data for 15 December showed 40 container ships arrived over the previous seven days, 29 of them, or 73 percent, waiting more than 48 hours, with a median stay of 71 hours. A delayed mainline plus a congested feeder port turns poor reliability into a real cost for garment shippers.
+
+## What Shippers Should Do
+
+Price the delay into the plan. A sailing with a 6 percent on time record should not be sold as a fixed arrival date. Quote a realistic window.
+
+Book early ahead of the Lunar New Year on 6 February 2027. The pre holiday rush is already pulling volume into December.
+
+Separate the price components. FAK increases, peak season surcharges, carbon charges and canal fees sit on top of the base rate.
+
+Track vessel by vessel on Israel, Gulf and Bangladesh cargo. With routings split between Suez and the Cape, per vessel tracking beats a blanket one.
+
+Keep an air option for time critical or high value cargo. The premium is smaller than the cost of a missed production window.
+
+## Plan With Realistic Transit Times
+
+The market is paying peak prices for a service that is late far more often than on time. Shippers who protect their margins price the delay, confirm every surcharge and work with a forwarder that tracks each leg rather than promising a date the lane cannot deliver.
+
+Spider Logistics moves cargo from China to Israel, Bangladesh, Africa and the Middle East with ocean freight, air freight, customs clearance and door to door delivery. If your shipment cannot afford a missed connection, contact our team for a realistic transit plan and a quote built on the current market.
+`
+  },
+  {
     slug: 'demand-growth-9-percent-rates-february-dec-15-2026',
     title: 'Demand Grows 9 Percent. The High Rates Last Until February.',
     excerpt: 'DHL Global Forwarding reported 9 percent year on year ocean demand growth in December and expects high rates to hold until the Lunar New Year in February 2027. SCFI hit 3,715.63, Shanghai to Rotterdam spot rose 75 percent from November, and Maersk targets USD 5,500 per 40ft in January. Here is what a longer, demand led rate window means for cargo from China to Africa, the Middle East, Israel and Bangladesh.',
