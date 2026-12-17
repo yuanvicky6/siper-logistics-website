@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'january-rate-reset-chattogram-space-dec-17-2026',
+    title: 'January Rates Reset Higher. Bangladesh Space Is Already Tight.',
+    excerpt: 'MSC opened week 53 at USD 5,000 per 40GP while January notices target USD 7,000. At Chattogram, 70 percent of recent arrivals waited over 48 hours. Here is how the year end split affects China to Israel, Bangladesh, Africa and Middle East cargo.',
+    date: 'December 17, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Carriers enter the final two weeks of December with January increase notices, firm Mediterranean rates and no relief yet for Bangladesh importers. MSC and CMA CGM are reported to target USD 7,000 per 40ft on some Europe services in January, while Maersk opened week 53 at USD 5,000. At Chattogram, 70 percent of recent arrivals waited more than 48 hours. For cargo from China to Israel, Bangladesh, Africa and the Middle East, the question is no longer whether a new tariff exists, but what a shipper will actually pay after space, surcharges and port delays.
+
+## Market Snapshot
+
+| Indicator, December 2026 | Reading | Source |
+|---|---|---|
+| MSC week 53 opening, Far East to Europe | **USD 5,000 per 40GP** | GF Futures, 17 December |
+| Reported January MSC and CMA CGM target | **USD 7,000 per 40ft** | GF Futures market report |
+| Maersk Mediterranean, 14 December | PSS **USD 2,000 per 40ft**, up from USD 1,500 | Maersk advisory |
+| Chattogram arrivals, seven days to 16 December | **37 ships**, 26 or **70 percent** over 48 hours | Ming Ri Shuhang AIS data |
+
+## January Notices Meet a Divergent Spot Market
+
+A 17 December futures market report describes a two step market: firm levels now, followed by another attempted increase into January. Maersk opened week 53 bookings at USD 5,000 per 40GP. MSC and CMA CGM have issued January increase notices targeting USD 7,000.
+
+An opening rate may cover limited departures, while a January notice remains a target subject to capacity and demand. Drewry expected Europe rates to rise further after its 10 December assessment put the World Container Index at USD 4,358 per FEU, up one percent, with Shanghai to Rotterdam at USD 4,244 and Shanghai to Genoa at USD 5,793. Neither the full notice nor a late December discount is guaranteed.
+
+## Surcharges Still Sit Outside the Headline
+
+MSC provides a useful example of why a FAK rate is not the final invoice. Its Far East tariff effective 15 December through 31 December set Northern Europe at USD 5,600 per 40ft, West Mediterranean, East Mediterranean and the Adriatic at USD 7,500, and the Black Sea at USD 7,700. North African destinations were higher: Algeria, Libya and Tunisia at USD 9,500.
+
+The MSC advisory reported by Container News and SHIP247 says these rates include ocean freight and the December Global Fuel Surcharge of USD 304 per TEU, plus specified emission control area charges. Carbon limitation and review surcharges remain separate, as do piracy risk, Suez Canal and local charges.
+
+Maersk and CMA CGM used different mechanisms in the same window. Comparing base freight alone can rank carriers incorrectly. Request a line by line quotation with the sailing, price trigger, fuel, carbon, canal and local charges.
+
+## Bangladesh Tightens as Chattogram Waits Grow
+
+The Bangladesh market is strengthening on the operational side as well as the rate side. A week 51 forwarder report says some mainstream carriers have temporarily stopped accepting certain Bangladesh bookings and are strictly controlling cargo weight. Near sailing prices and space are volatile, with last minute increases, earlier cutoffs and a higher risk of rollover reported.
+
+The port data explains the caution. Ming Ri Shuhang recorded 37 container ship arrivals at Chattogram in the seven days to 16 December. Of those, 26 remained for more than 48 hours, a rate of 70 percent, while the median stay was 70 hours. The port was rated severely congested.
+
+The port stay is only one part of the clock. Lighter vessels, customs and inland delivery add time after berthing, while Ramadan preparation adds a deadline. Confirm weight limits and equipment before loading, then negotiate free time around realistic dwell rather than ocean transit alone.
+
+## Israel and Middle East Quotes Need Lane Level Checks
+
+Direct Suez services are returning, but that does not produce one uniform Mediterranean price. A 16 December rate listing showed Yiwu to Haifa or Ashdod at USD 6,300 per 40HQ with COSCO, valid through 19 December and with a transit of about 40 days. Separate East China spot offers for late December listed Haifa and Ashdod around USD 7,030 per 40ft on one service and USD 7,700 on another direct Suez option.
+
+The gap reflects departure, routing, carrier, equipment and extras. A rate ending on 19 December is not a January commitment. Use air for urgent replenishment and ocean for volume with a confirmed sailing. For Gulf and African cargo, check the final feeder and inland leg as carefully as the mainline quote.
+
+## What Shippers Should Do Before Year End
+
+Book against a required delivery date, not against the cheapest headline. Ask for the confirmed vessel, cutoff, transit and free time in writing. For Bangladesh, clear cargo weight and dimensions with the carrier before trucking and reserve contingency for rollover at Chattogram. Split production into urgent and normal releases so one missed sailing does not delay the whole programme.
+
+Compare January offers on the same basis as December. Normalize the box type, included surcharges, route and delivery term, then stress test the quote against a further increase. Where a service returns through Suez, retain a contingency for congestion at the first European or Eastern Mediterranean call.
+
+Finally, protect the destination leg. Customs documents, importer registration, duties and last mile delivery determine whether a competitive ocean rate becomes a competitive landed cost. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, Africa and the Middle East, with customs clearance, consolidation and door to door delivery. Contact the team for a year end quotation with the full charge breakdown.
+`
+  },
+  {
     slug: 'schedule-reliability-collapse-rates-climb-dec-16-2026',
     title: 'Only 6 Percent Arrive on Time. The Rates Keep Climbing.',
     excerpt: 'Xeneta reports just 6.4 percent of Far East to North Europe ships arrived on time in December, down from 38.2 percent in June, while spot rose 3.5 percent to USD 4,043 per FEU. A six percent service at peak prices. Here is what the reliability collapse means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
