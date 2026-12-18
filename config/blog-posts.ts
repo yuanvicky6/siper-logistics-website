@@ -11,6 +11,65 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'wci-4609-six-percent-jump-dec-18-2026',
+    title: 'WCI Jumps 6 Percent to a Five-Month High. Asia Europe Leads Again.',
+    excerpt: 'Drewry lifted its World Container Index 6 percent to USD 4,609 per 40ft on 17 December, the third straight weekly gain and the highest since July 2026, as Shanghai to Rotterdam and Genoa rose 15 percent. Here is what it means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
+    date: 'December 18, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Container rates took another sharp step up this week. Drewry assessed its World Container Index at USD 4,609 per 40ft on 17 December, a 6 percent rise marking the third straight weekly increase and the highest since July 2026. Asia to Europe drove the move as carriers applied surcharges and shippers frontloaded cargo ahead of Chinese New Year. The Transpacific went the other way. For cargo from China to Israel, Bangladesh, Africa and the Middle East, the lane and surcharge list decide the invoice, not the headline index.
+
+## Market Snapshot
+
+| Indicator, 17 December 2026 | Reading | Source |
+|---|---|---|
+| Drewry WCI composite | **USD 4,609 per 40ft**, up **6 percent** | Drewry WCI, 17 December |
+| Shanghai to Rotterdam | **USD 4,869**, up **15 percent** | Drewry WCI |
+| Shanghai to Genoa | **USD 6,670**, up **15 percent** | Drewry WCI |
+| Shanghai to Los Angeles | USD 6,316, down 3 percent | Drewry WCI |
+| Shanghai to New York | USD 7,660, up 4 percent | Drewry WCI |
+| Drewry Intra Asia Container Index | USD 1,542, up 1 percent | Drewry IACI |
+
+## A Five-Month High Built on Asia Europe
+
+Drewry describes a market that is strengthening but uneven. Its 17 December assessment put the composite WCI at USD 4,609 per 40ft, up about USD 251 from a week earlier and the highest since July 2026. The rise was driven mainly by Asia to Europe, where spot rates from Shanghai to Rotterdam and Genoa climbed 15 percent to USD 4,869 and USD 6,670 after carriers applied surcharges.
+
+Drewry points to frontloading ahead of Chinese New Year and the Asia to Europe contract season. Only one blank sailing has been announced for next week, down from three, meaning more effective capacity. Rates are climbing even as capacity returns, a sign of how fast surcharges can outweigh extra ships. With higher January FAK rates and peak season surcharges published, Drewry expects further increases.
+
+## The Transpacific Tells a Different Story
+
+Not every lane joined the rally. On the same date, Shanghai to Los Angeles fell 3 percent to USD 6,316 per 40ft, while Shanghai to New York rose 4 percent to USD 7,660. Drewry notes six Transpacific blank sailings next week, two to the US East Coast and four to the West Coast, unchanged from this week, with capacity rising eastbound and falling westbound. A composite up 6 percent can still sit beside a 3 percent fall on a major lane.
+
+## January Price Lists Set the Next Floor
+
+Carrier notices show where the next leg may land. MSC published a Far East FAK tariff effective 1 to 14 January 2027 that lifts North Europe to USD 4,900 per 20GP and USD 7,000 per 40GP, a 25 percent rise from USD 5,600 in late December. East Mediterranean is listed at USD 8,100, the Black Sea at USD 8,200, and Algeria, Libya and Tunisia at USD 10,500 per 40ft.
+
+CMA CGM set its Asia to North Europe FAK at USD 4,050 per 20ft and USD 7,000 per 40ft from 1 January, and doubled its peak season surcharge by USD 500 per 20ft and USD 1,000 per 40ft. Maersk revised its Far East Asia to North Europe PSS to USD 1,000 per 20ft and USD 2,000 per 40ft and 45ft from 1 January by price calculation date, twice its 1 December level.
+
+These are quotes, not landed costs. Carriers bundle fuel and emission charges differently, and local, canal and container charges are often listed separately. A USD 7,000 FAK from two carriers is not the same invoice.
+
+## Bangladesh: Chattogram Remains Severely Congested
+
+The rate story is matched by an operational one at the Bangladesh gateway. Ming Ri Shuhang data at 03:16 on 17 December counted 36 container ship arrivals at Chattogram over seven days; 24, or 67 percent, stayed more than 48 hours and the median stay was 60 hours, with the port rated severely congested. Maritime Optima counted 56 vessels in port at 00:20 UTC on 18 December, 114 on the way and 61 departures in three days.
+
+The wait is not only at the berth. Lighterage, customs and inland delivery add days after a ship comes alongside, and the pre Ramadan push compresses the window. Confirm weight and equipment limits before trucking, then negotiate free time around a realistic dwell estimate.
+
+## Israel, Gulf and Africa Quotes Need Lane Level Checks
+
+Direct Suez services are returning, but that does not produce one uniform Mediterranean price. A 17 December rate sheet listed Nansha to Ashdod and Haifa at USD 5,150 per 20ft and USD 6,540 per 40ft, while Shekou quoted USD 6,525 per 40HQ to both Israeli ports. Ningbo to Haifa listings showed 40HQ quotes from USD 6,100 to USD 7,730, a spread of USD 1,630 between carriers, with the fastest around 39 days via transshipment.
+
+Gulf and Red Sea lanes remain far above Europe per box. Shekou to Jebel Ali was quoted at USD 9,100 per 40HQ, Umm Qasr at USD 11,700, Jeddah near USD 5,400 to USD 8,100, and Mombasa and Dar es Salaam around USD 3,300 to USD 4,600 per 40ft. War risk, feeders and destination charges explain much of the gap.
+
+## What Shippers Should Do
+
+Book against a required delivery date, not the lowest headline. Ask for the confirmed vessel, cutoff, transit time and free time in writing, then check whether a January PSS applies by price calculation date rather than booking date. For Bangladesh, clear weight and dimensions before trucking and budget for rollover at Chattogram. Split urgent and normal cargo so one missed sailing does not stop the programme.
+
+Compare January offers on the same basis as December: same box type, surcharge list, route and delivery term. Where a service returns through Suez, keep a contingency for congestion at the first European call.
+
+Finally, protect the destination leg. Customs documents, importer registration, duties and last mile delivery decide whether a competitive ocean rate becomes a competitive landed cost. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, Africa and the Middle East, with customs clearance, consolidation and door to door delivery. Contact the team for a January quotation with every charge shown.`
+  },
+  {
     slug: 'january-rate-reset-chattogram-space-dec-17-2026',
     title: 'January Rates Reset Higher. Bangladesh Space Is Already Tight.',
     excerpt: 'MSC opened week 53 at USD 5,000 per 40GP while January notices target USD 7,000. At Chattogram, 70 percent of recent arrivals waited over 48 hours. Here is how the year end split affects China to Israel, Bangladesh, Africa and Middle East cargo.',
