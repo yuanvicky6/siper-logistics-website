@@ -11,6 +11,65 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'scfi-transpacific-turn-benchmarks-disagree-dec-19-2026',
+    title: 'The SCFI Rises a Fourth Week. This Time the US Lanes Lead.',
+    excerpt: 'Shanghai export rates climbed a fourth straight week to 3,812.91 on 18 December, but the US West and East Coasts led with gains near 6 percent while Europe slowed to about 3 percent. Drewry, FBX and Freightos tell a different story, and January FAK notices met a hard floor. Here is what the index split means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
+    date: 'December 19, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Shanghai export rates rose a fourth straight week, but the leadership changed. The SCFI composite hit 3,812.91 on 18 December, up 2.62 percent, with US lanes doing the lifting rather than Europe. The West Coast jumped 6 percent and the East Coast almost 6 percent while North Europe gained about 3 percent. Other benchmarks disagree: Drewry had Shanghai to Los Angeles falling 3 percent the same week. When indexes split this wide, the number that matters is the one tied to a real sailing and a real surcharge list. Here is what it means for cargo from China to Israel, Bangladesh, Africa and the Middle East.
+
+## Market Snapshot
+
+| Indicator, 18 December 2026 | Reading | Source |
+|---|---|---|
+| SCFI composite | **3,812.91**, up **2.62 percent**, fourth weekly gain | Shanghai Shipping Exchange |
+| SCFI Shanghai to US West Coast | **USD 6,255 per FEU**, up **6 percent** | SCFI via cnyes |
+| SCFI Shanghai to US East Coast | **USD 8,596 per FEU**, up **5.9 percent** | SCFI via cnyes |
+| SCFI Shanghai to Europe | USD 4,859 per FEU, up 3.2 percent | Shanghai Shipping Exchange |
+| FBX weighted average | 3,706, up 196 points | Baltic Exchange, 18 Dec |
+| CCFI composite | 1,889.1, down 1.5 percent | Shanghai Shipping Exchange |
+
+## The Baton Passes to the Transpacific
+
+The weekly pattern flipped. A week earlier North Europe led with a 15.85 percent jump while the US West Coast fell USD 192 and the East Coast added just USD 19. On 18 December the SCFI West Coast rate rose USD 356, or 6.03 percent, to USD 6,255, and the East Coast added USD 481, or 5.93 percent, to USD 8,596. The gap between the two US coasts was USD 2,341. Europe still rose, but more gently: Shanghai to Europe reached USD 4,859 per FEU, up 3.2 percent, and Shanghai to the Mediterranean USD 6,849, up 3.2 percent. The Persian Gulf index climbed 4 percent to USD 7,618 per TEU. A fourth weekly gain sounds uniform. It is not.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Note | Source |
+|---|---|---|---|
+| Shanghai to US West Coast, SCFI | **USD 6,255 per FEU** | up 6 percent | SCFI, 18 Dec |
+| Shanghai to US East Coast, SCFI | **USD 8,596 per FEU** | up 5.9 percent | SCFI, 18 Dec |
+| Shekou to Ashdod or Haifa | USD 6,525 per 40HQ | direct spot | Forwarder card |
+| Guangzhou to Ashdod, MSC | USD 6,862 per 40HQ | 38 days | Ecer, 14 Dec |
+| Nansha to Jebel Ali | USD 8,400 to 9,600 per 40HQ | Gulf spot | Forwarder card |
+| Nansha to Jeddah | USD 5,400 to 8,100 per 40HQ | Red Sea | Forwarder card |
+| Mombasa / Dar es Salaam | USD 3,300 to 4,600 per 40ft | East Africa | Forwarder card |
+
+## When the Indexes Disagree
+
+This week shows why one index cannot price a shipment. Drewry assessed Shanghai to Los Angeles at USD 6,316 on 17 December, down 3 percent, while the SCFI put the West Coast at USD 6,255 a day later, up 6 percent. The two converge near USD 6,300 but travel in opposite directions because their reference weeks differ. The Baltic Exchange FBX weighted average rose 196 points to 3,706 on 18 December, with Asia to the US West Coast up USD 624 to USD 7,225 and the East Coast up USD 764 to USD 9,105, while Asia to North Europe fell USD 61 to USD 4,492. Freightos had the West Coast down 3 percent and Xeneta lower still. Across benchmarks, West Coast readings sit within about USD 750 of each other, but East Coast quotes span nearly USD 1,900. An index anchored quote means little without naming which index.
+
+## January Notices Meet a Hard Floor
+
+The mid December increase shows the limit of carrier pricing power. On 11 December forwarders reported January FAK reference levels near USD 7,500 to the West Coast and USD 10,500 to the East Coast, rises of roughly USD 1,100 and USD 2,500. The SCFI then moved only USD 356 and USD 481, about a third and a fifth of those targets. Market sources describe actual cargo moving at USD 6,000 to 6,500 West Coast and USD 7,300 to 7,800 East Coast, close to the Drewry figures. A published FAK is a ceiling, not a settlement. Carriers will try again before Chinese New Year on 6 February 2027, but the gap between notice and invoice stays wide.
+
+## 2027 Capacity: The Wave Building Now
+
+Supply limits how long rates can hold. Analysts forecast sharp capacity growth on all four east west mainlines in the first half of 2027, with a new ship wave in the second half. Asia to the Mediterranean leads at 27 percent nominal growth, or 15 percent after cancellations; Asia to the US West Coast adds 23 percent nominally, 11 percent net; Asia to North Europe and the US East Coast each add 16 percent. Drewry counts 47 blank sailings across 725 east west departures in weeks 49 to 53, a 6 percent rate. More sailings must be withdrawn to absorb new tonnage. For 2027 talks, spot strength is a floor, not a forecast.
+
+## Bangladesh Remains the Operational Bottleneck
+
+Rate movements matter less than dwell time at the destination. Ming Ri Shuhang AIS data at 03:16 on 19 December counted 40 container ship arrivals at Chattogram over seven days, with 25, or 63 percent, staying beyond 48 hours and a median call of 60 hours. The port is rated severely congested and handles more than 90 percent of Bangladesh sea trade. Eleven more vessels are due this week. Lighter shortages and Ramadan stockbuilding keep importers paying demurrage while containers wait.
+
+## What Shippers Should Do
+
+Book against a named vessel and a line by line quote, not an index headline. Separate base freight from fuel, carbon, canal, piracy and local charges, since carriers bundle them differently. For Israel and the Gulf, compare direct Suez options against transshipment on total transit, then negotiate free time around realistic dwell. For Bangladesh, confirm weight limits and equipment before loading and budget destination free time in days, not hours. Lock 2027 volume early with flexible clauses rather than chasing a peak that analysts expect to fade.
+
+Talk to our team for a lane by lane quotation that turns these indexes into a landed cost you can plan around.`,
+  },
+  {
     slug: 'wci-4609-six-percent-jump-dec-18-2026',
     title: 'WCI Jumps 6 Percent to a Five-Month High. Asia Europe Leads Again.',
     excerpt: 'Drewry lifted its World Container Index 6 percent to USD 4,609 per 40ft on 17 December, the third straight weekly gain and the highest since July 2026, as Shanghai to Rotterdam and Genoa rose 15 percent. Here is what it means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
