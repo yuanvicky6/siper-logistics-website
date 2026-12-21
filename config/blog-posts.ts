@@ -11,6 +11,63 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'panama-draft-bimco-ship-glut-dec-21-2026',
+    title: 'Panama Cuts Draft and BIMCO Sees a Ship Glut. Rates Rise Anyway.',
+    excerpt: 'Panama cuts Neopanamax draft from 50 to 49 feet on 27 December after the driest November on record, while BIMCO warns a record 15.9 million TEU orderbook and a full Suez return will weaken the market in 2027 and 2028. Spot rates are still climbing. Here is what the supply warnings mean for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
+    date: 'December 21, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The supply side is sending two warnings. The Panama Canal will cut Neopanamax draft from 50 to 49 feet on 27 December after November became the driest month in the waterway hydrological record. BIMCO warns that a record orderbook and a full Suez return will weaken the market in 2027 and 2028. Spot rates are still climbing: the SCFI hit 3,812.91 on 18 December and Drewry WCI reached 4,609 on 17 December, a five-month high. For cargo from China to Israel, Bangladesh, Africa and the Middle East, the invoice is still set by the sailing, the surcharge list and the port at the other end.
+
+## Market Snapshot
+
+| Indicator | Reading | Source |
+|---|---|---|
+| Panama Neopanamax draft from 27 Dec | **49 feet**, down from 50 | Panama Canal Authority, 2 Dec |
+| SCFI composite, 18 Dec | **3,812.91**, up **2.62 percent** | Shanghai Shipping Exchange |
+| Drewry WCI, 17 Dec | **USD 4,609 per 40ft**, up **6 percent** | Drewry |
+| BIMCO orderbook | **15.9 million TEU**, 46 percent of fleet | BIMCO, 19 Dec |
+| Suez transit recovery | about **68 percent** | Yang Ming, via UDN |
+
+## Panama Cuts Draft After a Record Dry November
+
+The Panama Canal Authority advised on 2 December that maximum authorised draft in the Neopanamax locks falls to 49 feet (14.94 metres) from 27 December. The watershed received about 75 millimetres of rain in November, the driest since records began in 1950. Gatun Lake stood at 86.29 feet in early December, about five feet above December 2023 when severe limits applied. Daily transit slots stay at 34. Draft has moved between 48 and 50 feet since July 2026, reaching 48 feet in September.
+
+Each foot lost removes about 300 to 350 TEU from a restricted vessel, by the authority estimate. Carriers can absorb one foot, but further dry-season cuts would reduce all-water Asia to US East Coast capacity and push cargo toward Suez routings and West Coast rail. Reports suggest draft could fall to about 44 feet by April or May 2027 if rain stays low, with the El Nino pattern expected to last into 2027.
+
+## BIMCO Counts a Ship Glut for 2027
+
+BIMCO chief shipping analyst Niels Rasmussen says record deliveries plus a full Suez return will weaken the market in 2027 and 2028. The orderbook is a record 15.9 million TEU, 46 percent of the fleet, with 5.7 million TEU contracted since the start of 2026. BIMCO sees supply growing 6.5 to 7.5 percent in 2027 and 11 to 12 percent in 2028, with deliveries of 3.7 million and 5.5 million TEU. Even with more scrapping, the fleet expands nearly 25 percent in two years, while cargo volume rises 3 to 5 percent, below the 5 to 5.5 percent estimated for 2026.
+
+BIMCO expects the Suez return to be complete in the first quarter of 2027, shortening voyages and lowering ship demand. Yang Ming puts actual transit recovery at about 68 percent, with alliances moving in stages. The International Monetary Fund forecasts growth of 3.4 percent in 2027 and 3.3 percent in 2028, assuming Hormuz normalises from March 2027. The United States and China trade truce expires on 10 January 2027. A bigger fleet and a shorter route are not cheaper freight when congestion absorbs the extra ships.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Note | Source |
+|---|---|---|---|
+| Shanghai to Europe, 40ft | **USD 4,859**, up 3.2 percent | SCFI, 18 Dec | Shanghai Shipping Exchange |
+| Shanghai to Persian Gulf, per TEU | **USD 7,618**, up 4 percent | SCFI, 18 Dec | Shanghai Shipping Exchange |
+| Yangshan to Ashdod, 40HQ | **USD 7,500** | Direct Suez, 22 Dec | Spot listing |
+| Yangshan to Haifa, 40HQ | **USD 7,700** | Direct Suez, 22 Dec | Spot listing |
+| Nansha to Jebel Ali, 40HQ | USD 8,400 to 9,600 | Spot space | Shipperunion |
+| Nansha to Dar es Salaam, 40ft | USD 3,400 to 5,200 | East Africa spot | Shipperunion |
+
+Israel quotes come from late December Yang Ming direct Suez sailings. A 16 December listing put Shenzhen to Ashdod or Haifa at USD 7,400 per 40HQ. A single benchmark cannot price a door delivery.
+
+## Chattogram Still Sets the Clock
+
+Ming Ri Shuhang counted 30 container arrivals at Chattogram in the seven days to 19 December; 18 vessels, or 60 percent, stayed over 48 hours, median 60 hours. Maritime Optima recorded 53 vessels in port at 00:03 UTC on 21 December, with 105 inbound and 27 berths.
+
+The terminal problem is structural. The Business Standard reported on 15 December, citing port authority data, that handling at Chattogram Container Terminal fell 22.5 percent to 143,133 TEU in July to November of fiscal 2026 and 2027, from 184,662 a year earlier. Four gantry cranes from 2005 are now about 21 years old and break down often. A two-day vessel operation now takes three days, and each extra day at berth can cost a line USD 15,000 to 20,000. The Financial Express counted 95 mother vessels waiting, with demurrage around USD 30,000 a day after free time.
+
+## What Shippers Should Do
+
+Treat draft and slot news as capacity news, not as a freight quote. Ask whether a Panama routing change alters the sailing date or weight limit, and get it in writing. Separate freight from surcharges: a January FAK notice and peak season surcharge are targets until a booking is confirmed, while fuel, carbon, canal and local charges are billed separately. Buy time where the port is slow. For Bangladesh cargo, negotiate free time around realistic dwell at Chattogram and confirm weight before loading. Compare routings for the Middle East and Israel, where direct Suez quotes of USD 7,500 to Ashdod and USD 7,700 to Haifa sit beside lower offers from other ports. Plan early for the first quarter of 2027.
+
+For cargo out of China, the practical answer is a quotation tied to a named sailing and port. Spider Logistics books ocean freight, air freight, customs clearance and door delivery from China to Israel, Bangladesh, Africa and the Middle East, with lane level rates rather than a single index number. Contact us to price your next shipment.`,
+  },
+  {
     slug: 'scfi-transpacific-turn-benchmarks-disagree-dec-19-2026',
     title: 'The SCFI Rises a Fourth Week. This Time the US Lanes Lead.',
     excerpt: 'Shanghai export rates climbed a fourth straight week to 3,812.91 on 18 December, but the US West and East Coasts led with gains near 6 percent while Europe slowed to about 3 percent. Drewry, FBX and Freightos tell a different story, and January FAK notices met a hard floor. Here is what the index split means for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
