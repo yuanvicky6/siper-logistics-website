@@ -11,6 +11,65 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'january-pss-oman-jeddah-dec-22-2026',
+    title: 'January PSS Lands Early: Oman Adds USD 2,000 and Jeddah USD 1,600 per Box',
+    excerpt: 'Maersk will add USD 2,000 per 40ft or 45ft box on non spot cargo from China to Oman and USD 1,600 to Jeddah from 1 January 2027. Chattogram congestion persists and Israel spot quotes remain elevated. Here is how to audit the January surcharge reset for shipments from China to the Middle East, Israel, Bangladesh and Africa.',
+    date: 'December 22, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The January reset is arriving before January. Maersk announced on 16 December that non spot cargo from China and other Far East origins to Oman will carry a Peak Season Surcharge of USD 1,000 per 20ft box and USD 2,000 per 40ft or 45ft box from 1 January 2027. The same notice puts Jeddah at USD 800 and USD 1,600. These are surcharges, not all in freight, and they sit beside local and contingency charges. At the same time, Chattogram recorded 26 of 39 recent arrivals over 48 hours on 22 December, while a same day Shanghai listing offered Haifa or Ashdod at USD 7,030 per 40ft. For shippers from China to the Middle East, Israel, Bangladesh and Africa, the booking date and the surcharge basis now matter as much as the headline rate.
+
+## Market Snapshot
+
+| Indicator | Reading | Source |
+|---|---|---|
+| Maersk PSS to Oman, from 1 Jan 2027 | **USD 1,000 / 20ft**, **USD 2,000 / 40ft or 45ft** | Maersk, 16 Dec |
+| Maersk PSS to Jeddah, from 1 Jan 2027 | **USD 800 / 20ft**, **USD 1,600 / 40ft or 45ft** | Maersk, 16 Dec |
+| Chattogram arrivals over 48 hours | **26 of 39**, or **67 percent**, median **60 hours** | Ming Ri Shuhang AIS, 22 Dec |
+| Shanghai to Haifa or Ashdod listing | **USD 4,945 / 20ft**, **USD 7,030 / 40ft** | Shipperunion, 22 Dec |
+| SCFI composite, latest weekly reading | **3,812.91**, up **2.62 percent** | Shanghai Shipping Exchange, 18 Dec |
+
+## The January Surcharge Reset
+
+Maersk separates two destinations often discussed as one Gulf market. The notices cover major Far East origins including China, with South Korea starting on 3 January. The Jeddah rate is lower. Both remain effective until further notice and apply across dry, reefer, flat rack, open top, tank and other listed equipment.
+
+The commercial detail is the Price Calculation Date. For non spot, non FMC bookings, Maersk uses the scheduled departure of the first water leg at confirmation. For FMC bookings, it uses the last container gate in date. A booking confirmed in December can therefore fall into the January tariff if its first sailing is in January. Comparing only base ocean rates can miss the amount that changes landed cost.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Note | Source |
+|---|---|---|---|
+| China to Oman, Maersk PSS | **USD 2,000 per 40ft or 45ft** | Add to freight, from 1 Jan | Maersk, 16 Dec |
+| China to Jeddah, Maersk PSS | **USD 1,600 per 40ft or 45ft** | Add to freight, from 1 Jan | Maersk, 16 Dec |
+| Shanghai to Haifa or Ashdod | **USD 7,030 per 40ft** | 22 Dec spot listing | Shipperunion |
+| Ningbo to Haifa | USD 6,100 to 7,730 per 40HQ | Four quotes, two direct | Souyunfei, Dec |
+| Shanghai to Persian Gulf, SCFI | **USD 7,618 per TEU**, up 4 percent | Index, 18 Dec | Shanghai Shipping Exchange |
+| Nansha to Jebel Ali | USD 8,400 to 9,600 per 40HQ | Recent spot reference | Forwarder card |
+
+The Israel listing is a market quote, not a carrier tariff. The Ningbo range is wider because it mixes direct and transshipment services, different carriers and different departure dates. The Oman and Jeddah figures are different again: they are mandatory surcharge levels for the stated non spot scope. Comparing USD 7,030 for a 40ft to Israel with USD 2,000 for PSS to Oman compares two different cost layers. A valid quotation must show both.
+
+## Chattogram Congestion Is Still Tightening
+
+The port data changed again on 22 December. Ming Ri Shuhang counted 39 container arrivals at Chattogram over seven days, of which 26 remained more than 48 hours, or 67 percent. The median stay was 60 hours and the port remained classified as severely congested. Ten more vessels were scheduled over the following week. The port handles more than 90 percent of Bangladesh seaborne trade and more than 95 percent of container traffic, so the queue quickly becomes an inland delivery problem.
+
+Cargo can clear one step and then wait for a truck, a chassis or a delivery appointment. Each extra day can trigger demurrage, detention and storage while production waits. Confirm free time in writing, align arrival with factory demand and nominate the customs broker before departure. For urgent replenishment, compare air freight against the full cost of a delayed production line.
+
+## What Israel Shippers Should Watch
+
+The 22 December Shanghai listing at USD 7,030 per 40ft sits inside the wider Ningbo to Haifa range, but it does not prove space on a sailing. Direct Suez services and transshipment via a Mediterranean hub have different transit times. A lower quote with an extra transfer can erase the saving if inventory misses a sales window.
+
+Ask for the service string, port pair, destination free time and empty return deadline. Confirm whether war risk, Suez, documentation, terminal handling and delivery are included. Price air freight against the value of time, not sea freight alone.
+
+## What Shippers Should Do Before 1 January
+
+First, separate base freight from every surcharge. Request a written breakdown for PSS, fuel, emissions, security, canal, local and contingency charges. Second, check the Price Calculation Date before confirming the booking. A small change in the first sailing date can move a shipment into the January tariff. Third, compare spot and non spot products on the same basis. The Maersk notices state that the PSS applies to non spot bookings; a spot quote may already include the carrier premium, but that must be verified rather than assumed.
+
+Fourth, build port time into the sale date. Negotiate realistic free time in Bangladesh and weigh transit certainty in Israel. Calculate January PSS before approving an Oman or Jeddah price. Keep a routing alternative: a nearby gateway or air sea combination can cost less than demurrage and a missed delivery.
+
+Spider Logistics provides ocean freight, air freight, customs clearance and door delivery from China to Israel, Bangladesh, Africa and the Middle East. Contact us for a quotation that names the sailing, the surcharge basis and the total delivery scope.`,
+  },
+  {
     slug: 'panama-draft-bimco-ship-glut-dec-21-2026',
     title: 'Panama Cuts Draft and BIMCO Sees a Ship Glut. Rates Rise Anyway.',
     excerpt: 'Panama cuts Neopanamax draft from 50 to 49 feet on 27 December after the driest November on record, while BIMCO warns a record 15.9 million TEU orderbook and a full Suez return will weaken the market in 2027 and 2028. Spot rates are still climbing. Here is what the supply warnings mean for cargo from China to Israel, Bangladesh, Africa and the Middle East.',
