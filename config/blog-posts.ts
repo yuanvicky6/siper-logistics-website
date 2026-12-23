@@ -11,6 +11,72 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'intra-asia-space-tight-long-haul-rates-dec-23-2026',
+    title: 'Long Haul Rates Firm. Regional Space Tightens.',
+    excerpt: 'Drewry WCI rose 6 percent to USD 4,609, but Dimerco reports intra-Asia space and equipment tightening as vessels move to long haul trades. Chattogram remains congested. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should confirm before the holiday.',
+    date: 'December 23, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The long haul market is firm, but the tighter link in many China origin supply chains is now the short leg. Drewry put the World Container Index at USD 4,609 per 40ft on 17 December, up 6 percent, while the Shanghai Shipping Exchange reported SCFI at 3,812.91 on 18 December. Yet Dimerco says ships shifting to long haul trades are leaving intra-Asia space and equipment tight. For cargo from China to Bangladesh, Israel, Africa and the Middle East, that divergence matters: the ocean benchmark may rise while feeder connections, transshipment slots and empty equipment determine whether the shipment actually moves.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Context | Source |
+|---|---|---|---|
+| Drewry WCI, 17 Dec | **USD 4,609 per 40ft**, up **6 percent** | Third weekly increase | Drewry |
+| Shanghai to Rotterdam | **USD 4,869 per 40ft**, up **15 percent** | Asia to Europe leads | Drewry |
+| SCFI, 18 Dec | **3,812.91**, up **2.6 percent** | Latest weekly release | Shanghai Shipping Exchange |
+| Shanghai to Persian Gulf | **USD 7,618 per TEU**, up **4 percent** | Includes ocean surcharges | Shanghai Shipping Exchange |
+| Intra-Asia conditions | Space and equipment **tightening** | Capacity moving to long haul | Dimerco, December report |
+
+## Regional Space Is the Hidden Constraint
+
+Dimerco says vessels redeployed to long haul services are constraining intra-Asia capacity and equipment, with Korea, Thailand, Indonesia and the Philippines particularly exposed. Ted Chen, its ocean freight sales and marketing director, warns that ships supporting lower long haul rates are leaving regional trades.
+
+That puts Bangladesh cargo routed through a regional hub, and Israel or Africa consolidations using feeders, at risk. A missed connection or unavailable empty container can erase a favorable ocean quote. Dimerco recommends confirming regional bookings and equipment at least four weeks before Chinese New Year on **6 February 2027**.
+
+## Trade Lane Rates
+
+| Lane | Indicative level | Scope | Source |
+|---|---|---|---|
+| Shanghai to Chattogram | **USD 4,324 per 40ft** | ONE, 16 days, valid to 24 Dec | Globy listing, 23 Dec |
+| Shanghai to Chattogram | **USD 4,764 per 40ft** | MSC, 16 days, valid to 29 Dec | Globy listing, 23 Dec |
+| Nansha or Shekou to Ashdod or Haifa | **USD 7,272 per 40HQ** | Forwarder sale rate | Shipperunion, 17 Dec |
+| Nansha or Shekou to Jebel Ali | **USD 8,400 / 9,600** | Forwarder sale rate | Shipperunion, 17 Dec |
+| Nansha to Dar es Salaam | **USD 3,100 / 4,100** | Forwarder sale rate | Shipperunion, 17 Dec |
+| Shanghai to Persian Gulf, SCFI | **USD 7,618 per TEU** | Index including surcharges | Shanghai Shipping Exchange, 18 Dec |
+
+The Globy listings use 40ft units and expiry dates. The 17 December Shipperunion card does not show the same validity or charge breakdown. SCFI is a per TEU benchmark, not a door to door offer. Confirm equipment, free time, handling, war risk and delivery before comparing totals.
+
+## Chattogram: Vessel Count Is Not Queue Time
+
+Maritime Optima recorded **56 vessels** at Chittagong at **02:05 UTC on 23 December**, including **12 container ships**, with **97 vessels** heading to the port and **13** due within 24 hours. The wider count includes bulk carriers, tankers and other vessel types, so it should not be read as a container queue alone.
+
+The AIS summary from Ming Ri Shuhang on 22 December gives the direct congestion signal: **26 of 39** container arrivals stayed more than **48 hours**, or **67 percent**, with a median of **60 hours**. Ten more vessels were expected within a week.
+
+Coordinate delivery appointments, customs release and empty return deadlines. Confirm the free time trigger and nominate the broker before departure from China.
+
+## Why a Softer Long Haul Outlook Does Not Mean Easy Space
+
+Drewry sees support from higher January FAK levels and surcharges, while Dimerco expects long haul softness as Suez services resume. Both can be true: announced tariffs can firm while realized spot pricing remains under pressure.
+
+For Middle East and Africa cargo, audit the routing. Ask whether the service is direct, which hub it uses and whether the feeder is confirmed. An unprotected connection can cost more than the freight saving.
+
+## What Shippers Should Do This Week
+
+Book the complete route, not only the ocean leg. Confirm the vessel, transshipment connection and equipment release in writing. Treat an unconfirmed feeder as a schedule risk.
+
+Separate urgent replenishment from volume. Keep predictable volume on ocean and reserve air for production critical items. Compare air quotes on chargeable weight, including handling, customs and delivery.
+
+Build port dwell into the delivery promise. With 67 percent of Chattogram container calls over 48 hours, transit time is not a delivery commitment. Agree free time and demurrage responsibility before loading.
+
+Recheck holiday rate validity. Several Bangladesh listings expire between 23 and 29 December. A pre Christmas rate may not survive a January sailing. Request the price calculation date and every mandatory charge.
+
+Firm benchmarks coexist with tighter regional links, and a busy port is not a fast port. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, Africa and the Middle East, with customs clearance, routing checks and door to door delivery built around the confirmed sailing.
+`,
+  },
+  {
     slug: 'january-pss-oman-jeddah-dec-22-2026',
     title: 'January PSS Lands Early: Oman Adds USD 2,000 and Jeddah USD 1,600 per Box',
     excerpt: 'Maersk will add USD 2,000 per 40ft or 45ft box on non spot cargo from China to Oman and USD 1,600 to Jeddah from 1 January 2027. Chattogram congestion persists and Israel spot quotes remain elevated. Here is how to audit the January surcharge reset for shipments from China to the Middle East, Israel, Bangladesh and Africa.',
