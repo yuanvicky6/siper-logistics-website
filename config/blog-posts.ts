@@ -11,6 +11,61 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'chattogram-lighter-shortage-throughput-dec-25-2026',
+    title: 'Forty Mother Ships Wait Off Chattogram. The Shortage Is Not Berths.',
+    excerpt: 'Dainik Purbatara reported on 23 December that 40 of 106 mother vessels at the Chattogram outer anchorage are waiting for lighters, while Drewry reported a 3.2 percent monthly fall in global port throughput. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should confirm before the January rate reset.',
+    date: 'December 25, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Forty of 106 mother vessels at the Chattogram outer anchorage are waiting to discharge for lack of lighters, Dainik Purbatara reported on 23 December. Unlike a berth queue, this bottleneck sits offshore, and it persists while global container rates climb for a fourth straight week. Drewry reported on 21 December that its Global Container Port Throughput Index fell 3.2 percent month on month in October but stayed 3.5 percent above a year earlier. For China to Bangladesh, Israel, Africa and Middle East shippers before the Lunar New Year, the gap between a quoted rate and physical delivery is widening.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| Chattogram, 23 Dec | **40 of 106 mother vessels waiting**, 66 unloading | Dainik Purbatara |
+| Chattogram calls, 7 days | **42 arrivals, 29 over 48h (69 percent)**, median 60h | Ming Ri AIS |
+| Drewry throughput, 21 Dec | **-3.2 percent MoM, +3.5 percent YoY**, October | Drewry |
+| WCI / SCFI | **USD 4,609, +6 percent** / **3,812.91, +2.62 percent** | Drewry / SHAQ |
+
+## Chattogram Bottleneck Moves Off the Berth
+
+Ming Ri AIS data counted **42 container arrivals** over seven days to 23 December, with **29, 69 percent, staying beyond 48 hours** and a median call of **60 hours**. Maritime Optima counted **57 vessels in port** on 22 December against **27 berths**. Chattogram handles over **90 percent of the sea trade** and **95 percent of the container trade** of Bangladesh, so anchorage delays spread inland.
+
+The fresh constraint is lighterage. The Bangladesh Water Transport Coordination Cell has **1,056 vessels** on its list, but most are working other routes, and some importers use loaded lighters as floating warehouses. On 22 December the shipping ministry ordered action against such storage and unpaid demurrage cleared within **15 days**; port rules already require discharged cargo to reach its destination within **72 hours**. The Business Standard estimated that each waiting mother vessel can cost **USD 35,000 to 40,000 or more per day** in hire, while LC margins for Ramadan essentials stay at minimum until **15 March**.
+
+## Trade Lane Rates
+
+| Lane and equipment | Indicative rate | Transit and validity | Source |
+|---|---|---|---|
+| Ningbo to Chattogram, 20GP / 40GP, wk 51 | **USD 2,800 / 4,400** | Up from 2,400 / 3,700 in wk 46 | Ming Ri |
+| Shanghai to Persian Gulf, 18 Dec | **USD 7,618 per TEU, +4 percent** | Includes surcharges | SHAQ |
+| Xiamen to Ashdod, 20GP / 40GP | **USD 5,725 / 7,975** | 39 days via Piraeus, to 11 Jan | Rateseek |
+| Shanghai to Haifa, ONE via Damietta | **USD 5,298 / 7,636** | 36 days, to 16 Jan | Ufsoo |
+| Shanghai or Ningbo to Dar es Salaam | **USD 2,800 / 4,500** | Direct; Maputo 3,500 / 5,000 | Wei Yun |
+
+Ningbo to Chattogram rose from **USD 2,400 / 3,700** in week 46 to **USD 2,800 / 4,400** in week 51 while the destination stayed severely congested. Israel 40GP quotes span **USD 7,636 to 8,346** by loading port and routing.
+
+## Global Throughput Falls Even as Rates Climb
+
+Drewry Port Throughput Indices, published 21 December, cover over **400 ports** and **80 percent of global container volumes**. October throughput fell **3.2 percent month on month** but gained **3.5 percent year on year**, with rolling 12 month growth slowing to **3.1 percent**. Greater China fell **5.4 percent monthly** as congestion diverted cargo to Busan, which set an October record with **18 percent annual growth**.
+
+Carriers are managing capacity too. Drewry Cancelled Sailings Tracker on 18 December put cancellations at **7 percent** of planned East-West sailings into late January. DHL Global Forwarding estimates more than **10 percent of the global fleet**, around **3.6 million TEU**, remains caught in port congestion, with **60 percent of Asia-Europe headhaul** planned via Suez and **6 to 12 months** of rebalancing ahead; some Gulf gateways face berthing delays beyond **two weeks**. Drewry WCI hit **USD 4,609 per 40ft** on 17 December, with Shanghai to Rotterdam at **USD 4,869** and Genoa at **USD 6,670**, both up **15 percent**. On 24 December FBX stood at **USD 3,584 per FEU**, and SCFIS Europe rose **16.17 percent to 2,900.68** on 21 December.
+
+## January Rate Reset and the Quote Reality
+
+Economic Daily reported on 25 December that MSC lifted Far East to North Europe FAK from **USD 3,920 to 4,900 per 20ft** and **USD 5,600 to 7,000 per 40ft**, with North Africa 40ft up to **USD 10,500**. CMA CGM posted **USD 4,050 / 7,000** plus **USD 1,000 per 20ft** PSS, and Maersk set **USD 1,000 per 20ft** and **USD 2,000 per 40ft** PSS. Published FAK is a planned price, not a transaction rate: GeekRate on 25 December showed OOCL cutting all **47 comparable quotes** and Hapag-Lloyd lowering **33 of 39**.
+
+## What Shippers Should Do
+
+Confirm the discharge method, not only the berth. For Bangladesh, ask in writing whether the vessel will be lightered and how lighters are allocated, then build the 72 hour cargo removal rule into the consignee plan. Negotiate destination free time and demurrage waivers before the box lands, since unpaid demurrage faces a 15 day clearance order.
+
+Book against cargo ready dates rather than the holiday calendar. Direct Ningbo to Chattogram strings run 12 to 19 days and Ramadan demand is pulling shipments forward. For Israel, compare direct calls with Piraeus and Damietta transshipment, check SII certification for electrical goods, and itemize war risk surcharges. For Africa, fix direct Dar es Salaam or Maputo space early; for the Gulf, allow for berthing delays above two weeks. Split urgent stock onto air freight and re cost quotes against their validity dates.
+
+The lighter shortage shows that the binding constraint is often after arrival. Spider Logistics arranges ocean and air freight from China to Bangladesh, Israel, Africa and the Middle East, with customs clearance, consolidation and door to door delivery, and prices the full landed cost including destination dwell.`,
+  },
+  {
     slug: 'intra-asia-space-tight-long-haul-rates-dec-23-2026',
     title: 'Long Haul Rates Firm. Regional Space Tightens.',
     excerpt: 'Drewry WCI rose 6 percent to USD 4,609, but Dimerco reports intra-Asia space and equipment tightening as vessels move to long haul trades. Chattogram remains congested. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should confirm before the holiday.',
