@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'port-queues-not-demand-2027-contracts-dec-26-2026',
+    title: 'Port Queues Are Holding Rates Up. Cargo Is Not.',
+    excerpt: 'Freightos put Asia-Mediterranean spot at USD 7,311 per 40ft container, a 2026 high, while Linerlytica puts demand growth at 2.5 percent and 1.5 million TEU stuck in North Asian ports. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should do before 2027 tenders.',
+    date: 'December 26, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Asia to Mediterranean spot rates hit their 2026 high on 21 December at USD 7,311 per 40ft container, yet Linerlytica puts global container demand growth at just **2.5 percent**, the slowest since 2023. The gap is explained by where the ships are, not by what customers are buying. Roughly **1.5 million TEU** of vessel capacity is held in congested North Asian ports, **33 percent** of all congestion-affected capacity worldwide, so tonnage freed by the Suez return is not reaching exporters. For China to Bangladesh, Israel, Africa and Middle East shippers planning January and 2027 contracts, telling a temporary queue apart from a durable rate floor is the key commercial call of the season.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| Asia-Med spot, 23 Dec | **USD 7,311/FEU, +4 percent**, 2026 high on 21 Dec | Freightos via FreightWaves |
+| Demand growth | **2.5 percent**, lowest since 2023 | Linerlytica via The Loadstar |
+| North Asia queue | **1.5 million TEU, 33 percent** of global congestion | Linerlytica via The Loadstar |
+| WCI, 17 Dec | **USD 4,609/FEU, +6 percent** | Drewry |
+
+## The Rally Rests on a Port Queue
+
+Drewry reported its World Container Index at **USD 4,609 per 40ft container** on 17 December, with Shanghai to Rotterdam up **15 percent to USD 4,869** and Shanghai to Genoa up **15 percent to USD 6,670**. Freightos put Asia to Mediterranean at **USD 7,311**, roughly **USD 640** above Drewry Genoa and **70 percent, or over USD 3,000**, above early November, while Asia to North Europe rose **1 percent to USD 4,497**. Xeneta averaged Far East to Mediterranean at **USD 6,246** on 10 December. Benchmarks agree on direction but sit hundreds of dollars apart on level, which matters for index-linked 2027 contracts.
+
+Shorter Suez rotations should have released ships. Gemini Cooperation and Premier Alliance have confirmed Asia-Europe Suez routings for 2027, MSC is returning except on joint services with ZIM, and just over **1 percent** of the global box fleet still rounds the Cape. Yet about **1.5 million TEU** sits in North Asian ports, against **12 percent** of congested capacity in Northern Europe and **11 percent** in India and the Middle East, according to Linerlytica. Ships at anchor cannot load the next sailing. Xeneta chief analyst Peter Sand put Far East to North Europe schedule reliability at **6.4 percent in December to date**, down from **38 percent in June**. Freightos expects congestion to worsen around Lunar New Year on **6 February 2027**.
+
+## Trade Lane Rates
+
+| Lane and equipment | Indicative rate | Transit and validity | Source |
+|---|---|---|---|
+| Shanghai-Rotterdam / Genoa, 40ft | **USD 4,869 / 6,670** | WCI 17 Dec, +15 percent each | Drewry |
+| Qingdao-Haifa, 20GP / 40HQ | **USD 6,144 / 8,346** | 44 days, valid to 18 Jan 2027 | Rateseek, 21 Dec |
+| Shekou-Ashdod / Haifa, 40HQ | **USD 7,400** | December spot, Ocean Alliance | Wei Yun, 16 Dec |
+| Shanghai-Jebel Ali, 40HQ | **USD 8,460** | 20GP USD 6,705, 7 carriers | Rateseek, 5 Dec |
+| Shanghai-Dar es Salaam, 20GP / 40HQ | **USD 2,800 / 4,500** | Direct sailing | Wei Yun, 16 Dec |
+
+Ocean freight only; THC, BAF, PSS, clearance and delivery are extra.
+
+## January Asking Prices Meet 2027 Supply
+
+MSC and CMA CGM have set January Asia-North Europe FAK targets of **USD 7,000 per FEU**, rising to **USD 8,500 and USD 8,600** for the West Mediterranean, The Loadstar reported on 24 December. Maersk adds a **USD 2,000 peak season surcharge** from 1 January. Hapag-Lloyd CEO Rolf Habben Jansen said 2027 contracts will close above 2026 levels, while Yang Ming strategy chief Tseng Chien-Chang cited fourth quarter spot rates as carrier leverage.
+
+The supply side tells a different story. Korea Shipowners Association chairman Park Jeong-seok said on 24 December that container capacity is projected to grow **9.5 percent in 2027**, naming Middle East conflict as the key variable. Xeneta forecasts fleet growth of **6.8 percent** against demand growth of **2.5 to 4 percent**, and average 2027 spot rates about **30 percent below Q3 2026**. MPC Container Ships put the orderbook at **15.3 million TEU** in mid-October, with **3.5 million TEU** due in 2027. Linerlytica calls February the key test, when weaker post-holiday cargo meets returning Suez tonnage.
+
+## Bangladesh Port Reality Has Not Eased
+
+Rate forecasts do not remove physical delays. Maritime Optima AIS data for Chittagong at 04:12 UTC on 26 December counted **52 vessels in port** against **27 berths**, with **93 expected arrivals**. The Observer BD reported more than **1.2 million tonnes** of essential goods stranded at the outer anchorage, over **500 lighter vessels** tied up by importers, and discharge waits of **20 to 30 days** against a normal **7 to 10 days**. The Financial Express estimated demurrage at around **USD 30,000 per day** per mother vessel after free time.
+
+## What Shippers Should Do
+
+- **Fix January and early February space now.** The queue and pre-holiday rush hold until 6 February 2027, and rolled bookings cost more than todays premium.
+- **Do not anchor 2027 tenders on December peaks.** Index-link to a named benchmark such as the WCI, or keep fixed terms short enough to reprice in March. Check which index the contract uses.
+- **Keep LCL and NVOCC validity short into February.** A buy rate locked in January can sit well above spot by March if the queue clears.
+- **Verify destination terms on Israel, Gulf and Africa bookings.** Confirm PSS and BAF applicability, SII, SABER or ECAS certification, and whether a Haifa booking carries a possible Ashdod discharge clause. Align customs documents, consolidation and last-mile delivery before the factory shutdown.
+
+Spider Logistics handles China-origin FCL, LCL, air freight, customs clearance and door-to-door delivery to Bangladesh, Israel, Africa and the Middle East. Contact our team for a January space plan and a 2027 contract review grounded in current port conditions.`,
+  },
+  {
     slug: 'chattogram-lighter-shortage-throughput-dec-25-2026',
     title: 'Forty Mother Ships Wait Off Chattogram. The Shortage Is Not Berths.',
     excerpt: 'Dainik Purbatara reported on 23 December that 40 of 106 mother vessels at the Chattogram outer anchorage are waiting for lighters, while Drewry reported a 3.2 percent monthly fall in global port throughput. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should confirm before the January rate reset.',
