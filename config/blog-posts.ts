@@ -11,6 +11,58 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'west-africa-pss-surcharge-split-dec-28-2026',
+    title: 'West Africa PSS Starts Today. Other Carriers Are Cutting Surcharges.',
+    excerpt: 'CMA CGM raises Cotonou to USD 600 per TEU on 28 December while cutting South Range ports to USD 50 and exempting Tema. Maersk filed two surcharge cuts and Hapag-Lloyd added USD 1,000 from Chittagong to Europe for 15 January. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before booking.',
+    date: 'December 28, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Carrier pricing notices dated 24 to 27 December 2026 do not all point up. On 28 December CMA CGM starts a revised peak season surcharge from China to West Africa that raises Cotonou to **USD 600 per TEU**, cuts South Range ports to **USD 50** and exempts Tema. In the same week Maersk filed two surcharge reductions and Hapag-Lloyd announced a **USD 1,000 per container** base freight increase from Chittagong to Europe for 15 January. For China to Bangladesh, Israel, Africa and Middle East shippers, check the loading date, contract rule and port scope before quoting.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| SCFI composite, 25 Dec | **3,881.20, +1.79 percent**, fifth weekly rise | Shanghai Shipping Exchange |
+| WCI, 17 Dec | **USD 4,609/FEU, +6 percent** | Drewry |
+| Asia-Med spot, 26 Dec | **USD 7,311/FEU, +4 percent**, 2026 high | Freightos |
+
+## West Africa PSS Starts Today, With Sharp Port Differences
+
+A CMA CGM advisory dated 23 December, tracked by Forwarder News as of 27 December, applies a revised peak season surcharge from China and its SARs to West Africa on **28 December loading dates**, short-term contracts only. Cotonou jumps from USD 200 to **USD 600 per TEU**; the Central Range of Nigeria, Ivory Coast, Equatorial Guinea and Togo holds at **USD 200**; Tema stays exempt; the South Range of Angola, DRC, Namibia, Gabon and Cameroon drops from USD 200 to **USD 50**; other North Range ports at **USD 350**, and Senegal at **USD 400**, down from 500.
+
+| CMA CGM China to West Africa PSS, 28 Dec | USD per TEU |
+|---|---|
+| Cotonou | **600**, up from 200 |
+| Nigeria, Ivory Coast, Togo | **200** |
+| Tema, Ghana | **0**, exempt |
+| South Range, Angola to Cameroon | **50**, down from 200 |
+
+CMA CGM **USD 250 per TEU** PSS from China to Tanzania, Kenya and Mozambique starts **1 January 2027**, with South Africa absent from the latest advisory. A **USD 500 per TEU** congestion charge to Monrovia starts **15 January 2027**.
+
+## Notices Moving the Other Way, and Bangladesh Export Up
+
+Maersk advisories dated **24 December** cut its peak season surcharge from east coast South America to Europe to **USD 200 per dry box and USD 0 per reefer** from 1 January 2027, and reduce the emergency contingency surcharge from the Indian Subcontinent to east coast South America on 40ft and 45ft dry boxes, listing **1,100 for Bangladesh, Sri Lanka and Maldives** with no currency stated. Maersk also filed a Far East to North Europe increase for **11 January 2027** without amounts.
+
+Hapag-Lloyd moves the other way for Bangladesh exports. From sailings on or after **15 January 2027**, base freight rises **USD 1,000 per container** on 20ft and 40ft dry boxes from Nhava Sheva, Mundra, Ennore, Colombo and Chittagong to North Europe, the Mediterranean and the Black Sea. Container News and Maritime Gateway report Chittagong to North Europe 20ft base freight rising from **USD 4,557 to USD 5,557**, and to Mediterranean and Black Sea from **USD 4,651 to USD 5,651**, with bunker, security, THC and PSS extra. On 1 January, CMA CGM Asia to North Europe FAK is **USD 4,050 per 20ft and USD 7,000 per 40ft** plus a **USD 1,000 per TEU** PSS on deals over 30 days, while Maersk PSS doubles to **USD 1,000 and USD 2,000** per 20ft and 40ft.
+
+## Spot Rates and Rate Letters Diverge
+
+Shanghai Shipping Exchange put the SCFI at **3,881.20 on 25 December**, up **1.79 percent** for a fifth weekly gain, with Europe base port spot at **USD 3,222 per TEU** and SCFIS Europe at **2,900.68, up 16.17 percent**. Drewry WCI reached **USD 4,609 per 40ft** on 17 December, up **6 percent** for a third straight week and the highest since July, with Shanghai to Rotterdam at **USD 4,869** and Shanghai to Genoa at **USD 6,670**, both up **15 percent**. Freightos put Asia to Mediterranean at **USD 7,311** on 26 December, up **4 percent**, and Asia to North Europe at **USD 4,497**.
+
+Yet the forward curve discounts the rally: EC2703 settled at **2,442.5 on 25 December, down 5.02 percent**. GeekRate data for **28 December** show OOCL cutting **38 of 60 comparable quotes** against 25 December, with CMA CGM mixed and more cuts than hikes. Some forwarders doubt January hikes will hold. Drewry still tracks about **7 percent** of east-west sailings blank between week 52 and week 3.
+
+## What Shippers Should Do
+
+For **Bangladesh**, container conditions are calmer than the bulk lighter shortage reported earlier this month. Ming Ri AIS at **28 December 03:16** recorded **5 container vessels at Chittagong**, **3 over 24 hours, or 60 percent**, with a **35 hour** average stay and **12 arrivals due in seven days**. Sea-Win week 52 reports stable rates and eased congestion, but warns that overweight policies must be confirmed. Hangyun365 puts Ningbo to Chittagong at **USD 2,850 per 20GP and USD 4,450 per 40GP** in week 52, edging to **USD 2,900 and USD 4,500** in week 53. Exporters selling to Europe should compare Hapag-Lloyd 15 January pricing now.
+
+For **Israel**, Souyunfei listings updated 21 to 25 December quote Ningbo to Haifa at **USD 5,050 to USD 7,700 per 20GP** and **USD 7,200 to USD 8,000 per 40HQ**, with Maersk at **USD 7,200** for around 26 days and ZIM direct at **USD 7,730** for around 41 days; Yiwu to Haifa 40HQ is **USD 7,400** valid to 29 December. Confirm the discharge port in writing, since some Haifa bookings can be shifted to Ashdod, and check SII certification.
+
+Across **Africa and the Middle East**, note that CMA CGM West Africa and Monrovia surcharges use loading date, and the China to East Africa PSS starts on 1 January loading. A box gated in on 31 December but loaded on 1 January can attract a different charge. Bundle origin charges, THC, ETS, security fees and destination delivery into one all-in quote. Spider Logistics handles China origin consolidation, customs clearance and door-to-door delivery to Bangladesh, Israel, Africa and the Middle East; send your ready date and port for a dated all-in quote.
+`,
+  },
+  {
     slug: 'port-queues-not-demand-2027-contracts-dec-26-2026',
     title: 'Port Queues Are Holding Rates Up. Cargo Is Not.',
     excerpt: 'Freightos put Asia-Mediterranean spot at USD 7,311 per 40ft container, a 2026 high, while Linerlytica puts demand growth at 2.5 percent and 1.5 million TEU stuck in North Asian ports. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should do before 2027 tenders.',
