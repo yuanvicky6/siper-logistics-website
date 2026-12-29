@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'scfis-europe-uswc-split-suez-chattogram-dec-29-2026',
+    title: 'Europe Settlement Jumps 10.2 Percent. US West Coast Falls 13.1 Percent.',
+    excerpt: 'Shanghai Shipping Exchange showed a 23.3 percentage point split in settled rates on 28 December 2026, as Suez Canal November revenue doubled and Chattogram set a new annual container record. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before booking January sailings.',
+    date: 'December 29, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Shanghai Shipping Exchange published a **23.3 percentage point split** on 28 December 2026: settled Europe rates rose **10.2 percent** while US West Coast rates fell **13.1 percent** in the same week. That gap reveals where year-end capacity is going better than the composite index. With Suez November revenue up **105 percent** and Chattogram setting a throughput record, China origin shippers to Bangladesh, Israel, Africa and the Middle East face three signals to reconcile before booking January sailings.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| SCFIS Europe, 28 Dec | **3,196.04, +10.2 percent** | Shanghai Shipping Exchange |
+| SCFIS US West Coast, 28 Dec | **3,339.83, -13.1 percent** | Shanghai Shipping Exchange |
+| SCFI composite, 25 Dec | **3,881.20, +1.79 percent**, fifth rise | Shanghai Shipping Exchange |
+| WCI, 17 Dec | **USD 4,609/FEU, +6 percent** | Drewry |
+| Suez transits, Nov | **1,550, +33.6 percent**, USD 780m revenue | Suez Canal Authority |
+
+## Settlement Rates Diverge by 23.3 Points
+
+SCFIS tracks settled rates for sailings that departed **21 to 27 December**, so it lags booking quotes by roughly a week. Europe climbed from **2,900.68 to 3,196.04**, extending a run from **2,268.80 on 7 December**, a **40.9 percent** gain in three weeks. US West Coast dropped from **3,841.11 to 3,339.83**, down **12.2 percent** over the same period, according to ShipUniverse citing Shanghai Shipping Exchange.
+
+The SCFI composite tells a calmer story: **3,881.20 on 25 December**, up **68.29 points** for a fifth consecutive weekly gain, with CCFI at **1,960.81, up 3.8 percent** and Europe spot at **USD 3,222 per TEU, up 5.67 percent**. Futures price a pause. CITIC Futures reports the EC main contract at **2,387 on 28 December, down 2.27 percent**, and Nanhua Futures notes five of nine carriers held comparable quotes flat on 28 December, so January hikes are not broadly implemented.
+
+Keep three benchmarks separate: SCFI is a booking composite, SCFIS a settled rate for past sailings, and EC futures a forward view. Published January FAK levels of **USD 7,000 per 40ft** from MSC and CMA CGM to North Europe are list prices, not transaction rates; CITIC Futures reports actual week 51 and 52 MSK AE1 business opening at **USD 4,500 to 4,600 per FEU** and AE2 at **USD 4,935**, with MSC online at **USD 6,540**.
+
+## Suez Volume Returns as Chattogram Sets a Record
+
+Suez Canal Authority data show **1,550 transits in November**, up **33.6 percent** from 1,160 a year earlier, with net tonnage up **95 percent to 94.4 million tonnes** and revenue up **105 percent to USD 780 million**, against USD 380 million. The first half of December added **726 transits, up 37 percent**, and **USD 373 million, up 100.5 percent**. Sea-Intelligence expects about **80 percent** of Asia Europe capacity to use Suez by the end of January 2027, up from a 60 percent forecast six weeks earlier. Shorter voyages release ships, which caps forward curves.
+
+Chattogram offers a different picture. CargoCompass, citing Chattogram Port Authority figures on 28 December, reports **3,418,600 TEU handled from 1 January to 23 December**, beating the full 2025 total of **3,409,100 TEU** by **9,531 TEU** with eight days to spare. The gain was uneven: the first half rose **7.5 percent to 1,757,800 TEU**, while July to November fell **4.7 percent to 1,428,500 TEU**, including a **12.6 percent** drop in August. It handles about **92 percent** of Bangladesh seaborne trade and **99 percent** of its containers, while roughly **100 bulk vessels** await lighters at the outer anchorage.
+
+## Trade Lane Rates
+
+| China to destination | Current reference rate | Basis and date |
+|---|---|---|
+| Ningbo to Jebel Ali | **USD 7,025 per 20GP** low, 40HQ from **USD 8,536** | RateSeek, 28 Dec |
+| Shanghai to Jebel Ali | **USD 8,300 / 10,000** per 20GP / 40HQ | ShipperUnion, 29 Dec |
+| Ningbo to Haifa | **USD 5,661 / 7,622** per 20GP / 40HQ, MSC direct | Souyunfei, sailing 31 Dec |
+| Shanghai to Durban | **USD 7,915 per 40HQ** | ShipperUnion, 29 Dec |
+| Nansha to Dar es Salaam | **USD 2,850 / 4,500** per 20GP / 40HQ | ShipperUnion, 24 Dec |
+| Ningbo to Jeddah | **USD 7,613 per 40HQ** | ShipperUnion, 29 Dec |
+| Tianjin to Chittagong | **USD 2,950 / 4,550** per 20GP / 40GP, week 51 | Hangyun365 |
+
+Rates are port to port ocean freight; local charges, bunker, security, ETS and PSS are extra. ONE also updates its Emergency Fuel Surcharge on **15 January 2027** to **USD 120 per TEU** for long haul head haul dry cargo, **USD 160** for reefer, **USD 60** for back haul dry and **USD 80** for reefer.
+
+## What Shippers Should Do
+
+**Bangladesh:** Ming Ri AIS at **29 December 03:16** shows only **6 container vessels at Chittagong**, **1 over 24 hours, or 17 percent**, with a **15 hour** average stay and **10 arrivals due in seven days**. Treat that as a holiday arrival lull, not a structural fix, while the lighter backlog persists. Book early, confirm overweight rules, and negotiate free time against realistic berth waiting.
+
+**Israel and the Middle East:** Ningbo to Haifa direct options span **USD 7,200 to 8,000 per 40HQ**, with Maersk at **USD 7,200 for about 26 days** via East Med transshipment and MSC at **USD 7,622 for 39 days** direct. Confirm the exact discharge port and SII product certification before releasing cargo.
+
+**Africa and risk watch:** Dar es Salaam and Maputo rates from Nansha remain far below Durban, but verify transit time and destination free time. Note that USTR proposed up to **20 percent** additional tariffs on Chinese goods under Section 301 with comments open until **5 January 2027**. Spider Logistics provides China origin consolidation, customs clearance and door-to-door delivery to Bangladesh, Israel, Africa and the Middle East; send your ready date, cargo details and destination for a dated all-in quote.`,
+  },
+  {
     slug: 'west-africa-pss-surcharge-split-dec-28-2026',
     title: 'West Africa PSS Starts Today. Other Carriers Are Cutting Surcharges.',
     excerpt: 'CMA CGM raises Cotonou to USD 600 per TEU on 28 December while cutting South Range ports to USD 50 and exempting Tema. Maersk filed two surcharge cuts and Hapag-Lloyd added USD 1,000 from Chittagong to Europe for 15 January. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before booking.',
