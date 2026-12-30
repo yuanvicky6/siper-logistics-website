@@ -11,6 +11,62 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'middle-east-berth-gridlock-year-end-rates-dec-30-2026',
+    title: 'Middle East Berths Jam as Container Rates Close 2026 at a High',
+    excerpt: 'Linerlytica Week 52 puts SCFI at 3,881 and 10.9 percent of the fleet at anchor, while MSC TESSA turned back after weeks off Khor Fakkan. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before January bookings.',
+    date: 'December 30, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `Linerlytica Week 52 report, published **29 December 2026**, describes a container market closing the year at its highest freight and charter rates, with **10.9 percent** of the global fleet stuck at anchorages. Ships released by the return to Suez since October have been absorbed by strong Red Sea and Arabian Sea demand and by Middle East port queues. For China origin shippers to Bangladesh, Israel, Africa and the Middle East, berth access now shapes delivery dates as much as headline rates.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| SCFI, 25 Dec | **3,881.20, +1.79 percent**, fifth rise, **+134 percent** YoY | Shanghai Shipping Exchange / Linerlytica |
+| CCFI, 25 Dec | **1,960.81, +71 percent** YoY | Shanghai Shipping Exchange / Linerlytica |
+| Global fleet at anchor | **10.9 percent**, record high | Linerlytica, Week 52 |
+| Container orderbook | **17 million TEU** | Linerlytica, Week 52 |
+| WCI, 17 Dec | **USD 4,609/FEU, +6 percent** | Drewry |
+
+Average container ship charter rates are up **13 percent** year to date, and the charter index to CCFI ratio stands at **202 percent**, well above the **107 percent** long term average though below the **352 percent** peak of 2025, according to Linerlytica. In TEU mile terms, supply growth has outpaced demand since October, yet effective capacity stays tight because congestion pins ships up. Linerlytica projects deliveries of **1.64 million TEU in 2026**, down **25.8 percent**, then **3.85 million TEU in 2027**, up **134.8 percent**, and **5.85 million TEU in 2028**, up **51.9 percent**. PortNews reported on 29 December that idle containership capacity rose by **29,000 TEU** but remains below **1 percent** of the fleet, while the Ningbo to Europe freight index jumped **10.8 percent**.
+
+## Middle East Berths Set the Pace
+
+The sharpest bottleneck sits outside the Strait of Hormuz. Linerlytica reports that the **24,116 TEU MSC TESSA** left Nhava Sheva on 23 November, waited off Khor Fakkan from 27 November without securing a berth, and returned to Nhava Sheva on 23 December to discharge its Middle East cargo. The **23,756 TEU MSC AMBRA** waited more than three weeks before berthing at Khor Fakkan on 2 December. MSC has redirected 24,000 TEU class ships into its Middle East and Indian Subcontinent network, absorbing capacity freed by Suez returns.
+
+AIS data from Hangyun365 at **29 December 03:16** show **7 container vessels at Khor Fakkan**, **6 of them over 24 hours, or 86 percent**, with a **59 hour** average stay and **10 arrivals due in seven days**. Industry advisories cite about **44 merchant ships off Khor Fakkan** and **51 off Fujairah** on 27 December. Forwarder bulletins also report anchorage waits of **10 to 16 days** and Maersk rules requiring dangerous goods discharged at Khor Fakkan to clear through Sajaa ICD, with bonded road transfers to Jebel Ali or Abu Dhabi. UKMTO advisories on 28 December and Xinhua reporting on 29 December describe fresh tanker incidents near Hormuz, keeping war risk and conservative routing in play.
+
+## Trade Lane and Booking Benchmarks
+
+| Route | Benchmark | Basis and date |
+|---|---|---|
+| Shanghai to Rotterdam, 2 Jan-6 Feb | **USD 3,140 / 5,280** per 20GP / 40GP | Maersk booking, Jin10, 29 Dec |
+| Shanghai to Rotterdam, 8 Jan-13 Feb | **USD 3,370 / 5,640** per 20GP / 40GP | Maersk new window, 29 Dec |
+| Shanghai to Rotterdam, 4 Jan-18 Feb | **USD 3,600 / 6,075** per 20GP / 40GP | CMA CGM new window, 29 Dec |
+| Asia to US West / East Coast | **about USD 7,400 / 9,100** per FEU, **+11 / +9 percent** | Freightos FBX via Qingdao Daily, 30 Dec |
+| Shanghai to Europe / Mediterranean | **USD 3,222 / 5,098** per TEU | SCFI, 25 Dec |
+
+These figures mix carrier booking tables, spot assessments and index levels, so compare like with like. Published January windows are offers, not settled business, and ocean freight excludes THC, bunker, security, ETS and peak season surcharges.
+
+## New Loops Into South Asia and the Red Sea
+
+Capacity is being redeployed rather than disappearing. Ningbo Customs reports that MSC launched its India Pakistan Red Sea service at Ningbo Zhoushan with a first call handling **4,000 TEU**. The weekly loop uses **6 vessels of 5,500 TEU** on a **42 day** rotation calling Singapore, Colombo and Djibouti, adding about **16,000 TEU per month** and linking the Yangtze River Delta directly to South Asia, the Horn of Africa and the Red Sea. Ningbo Zhoushan now runs more than **310 container routes**.
+
+Linerlytica also notes that BAL Container Line adds **3 ships** to its China Red Sea service from **1 January 2027**, bringing the loop to **4 vessels of 1,200 to 1,765 TEU** with Qingdao, Jeddah, Shanghai and Nansha coverage. These loops improve direct space to Colombo, Djibouti and Jeddah, but they do not by themselves clear the Gulf transshipment backlog.
+
+## What Shippers Should Do
+
+**Middle East and Israel:** confirm the exact discharge port and whether cargo routes via Khor Fakkan, Fujairah or Jebel Ali, plus any bonded inland transfer. Build schedule buffer around anchorage waiting, verify free time from actual discharge, and check SII product certification for Israel before cargo release.
+
+**Bangladesh:** the new Colombo linked loops add feeder options, but Chattogram space and lighter turnaround still govern final delivery. Book early, confirm overweight limits and align demurrage cover with realistic anchorage time.
+
+**Africa:** Djibouti calls offer an alternative entry for East Africa, while Dar es Salaam and Durban remain lower cost than many Gulf destinations. Confirm destination free time and inland haulage capacity before committing to a door delivery date.
+
+Spider Logistics provides China origin consolidation, customs clearance and door-to-door delivery to Bangladesh, Israel, Africa and the Middle East; send your ready date, cargo details and destination for a dated all-in quote.`,
+  },
+  {
     slug: 'scfis-europe-uswc-split-suez-chattogram-dec-29-2026',
     title: 'Europe Settlement Jumps 10.2 Percent. US West Coast Falls 13.1 Percent.',
     excerpt: 'Shanghai Shipping Exchange showed a 23.3 percentage point split in settled rates on 28 December 2026, as Suez Canal November revenue doubled and Chattogram set a new annual container record. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before booking January sailings.',
