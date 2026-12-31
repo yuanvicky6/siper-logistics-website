@@ -11,6 +11,64 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'chattogram-yard-deadline-january-reset-dec-31-2026',
+    title: 'Chattogram Yards Hit 80 Percent. Penal Rent Starts Tomorrow.',
+    excerpt: 'The Chattogram Port Authority warned that penal space rent begins on 1 January 2027 as 47,222 TEU fill 80 percent of its yards. At the same time, carriers reset January rates and a Red Sea evacuation notice names seven Saudi ports. Here is what China origin shippers to Bangladesh, Israel, Africa and the Middle East should check.',
+    date: 'December 31, 2026',
+    category: 'Industry Insights',
+    readTime: '6-8 min read',
+    coverImage: '',
+    content: `The last day of 2026 brings a clearance deadline rather than a quiet close. The Chattogram Port Authority (CPA) warned that penal space rent on imported full load containers starts on **1 January 2027** unless importers speed up delivery by **31 December**, with **47,222 TEU** occupying about **80 percent** of yards. On the same date, carriers reset January freight and surcharges, while a Houthi notice names seven Saudi Red Sea ports for evacuation. For China origin shippers to Bangladesh, Israel, Africa and the Middle East, the cost of waiting now sits at the destination as much as on the booking sheet.
+
+## Market Snapshot
+
+| Indicator | Latest reading | Source |
+|---|---|---|
+| Chattogram yard occupancy | **47,222 TEU, 80 percent** of **59,000 TEU** capacity | CPA / CCCI via The Business Standard, 27 Dec |
+| CPA FCL backlog, 22 Dec | **48,221 TEU, about 85 percent** | CPA letter via Maritime News BD |
+| SCFI composite, 25 Dec | **3,881.20, +1.79 percent**, fifth rise, **+134 percent** YoY | Shanghai Shipping Exchange |
+| Xeneta XSI-C, 30 Dec | **USD 4,759** Far East to North Europe, **+1.1 percent** | Xeneta via Ocean Freight Japan, 31 Dec |
+
+## The 31 December Clearance Deadline at Chattogram
+
+The CPA letter dated **22 December** to the Chattogram Chamber of Commerce and Industry (CCCI) and garment exporters body BGMEA counted **48,221 TEU** of full load imports, about **85 percent** of capacity. By **27 December**, the chamber put occupancy at **47,222 TEU**, or **80 percent** of nominal **59,000 TEU** capacity. CPA and the chamber say **30 to 40 percent** should stay vacant, or **35,400 to 41,300 TEU**. Most stranded boxes hold garment raw materials and commercial goods.
+
+CPA warned that imported FCL containers face penal storage charges by slab from **1 January 2027** if delivery does not rise enough by **31 December**. Slab rates are unpublished, and their interaction with an earlier suspension of fourfold rent until **28 February 2027** is unclear. CCCI President Amirul Haque proposed auctioning about **10,000** long held uncleared boxes and moving delivery to private off dock depots, steps he estimates could lift turnover by **20 percent**. Customs agents say a box should leave within **three to five days**.
+
+Ming Ri Shuhang AIS data at **31 December 03:16** show **11 container arrivals**, **9 over 24 hours, or 82 percent**, with an average stay of **41 hours** and **13 vessels due in seven days**. That is a 24 hour measure with a moderate congestion rating, but it leaves little slack for late pickup. The port handled more than **3.41 million TEU** by **23 December**, exceeding its full 2025 volume.
+
+## Carrier Increases Start on 1 January
+
+| Lane or charge | January level | Basis and source |
+|---|---|---|
+| Asia to North Europe, CMA CGM FAK | **USD 7,000 per 40ft**, to 14 Jan | From 1 Jan 2027, Ocean Freight Japan / Forwarder News |
+| Asia to West Med and Adriatic, CMA CGM FAK | **USD 8,600 per 40ft** | From 1 Jan 2027, Forwarder News |
+| Far East to North Europe, Maersk PSS | **USD 1,000 / 20ft**, **USD 2,000 / 40ft or 45ft** | From 1 Jan 2027, Maersk notice |
+| China to Tanzania, Kenya, Mozambique PSS | **USD 250 per TEU** | From 1 Jan loadings, CMA CGM |
+| China to Cotonou PSS | **USD 600 per TEU**; **Tema exempt** | From 28 Dec loadings, CMA CGM |
+
+These are tariff and surcharge layers, not all in door rates. MSC lifted Far East FAK to **USD 5,600 per 40ft** for North Europe and **USD 7,500** for the West Med on **15 December**, while CMA CGM quoted **USD 7,600** through **31 December**. GeekRate **31 December** tables show Maersk **USD 5,510 to 6,575 / 40ft**, MSC **USD 6,540**, CMA CGM **USD 5,925 to 7,325 / 40GP** and OOCL **USD 5,815 to 6,257 / 40GP and 40HC**; **26 of 44** OOCL quotes rose.
+
+
+For Israel, Souyunfei **31 December** listings show Yiwu to Haifa with Maersk at **USD 7,400 / 40HQ** in about **31 days**, and Yiwu to Ashdod with COSCO at **USD 7,600 / 40HQ** in about **40 days**, valid to **2 January**.
+
+## Red Sea Ports Face a Fresh Warning
+
+On **29 and 30 December**, the Houthi run Humanitarian Operations Coordination Center (HOCC) issued an evacuation notice covering **seven Saudi Red Sea ports**: Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jazan and NEOM. It urged carriers to cancel calls and warned that non compliant vessels could be targeted, Reuters and China Daily reported. UKMTO incident **280-26** recorded a tanker struck at the Jazan refinery on **30 December at 04:46 local time**, crew safe, plus an incident **5 nautical miles east of Fujairah**. Saudi authorities had not confirmed the claimed attacks on energy facilities. Brent eased to about **USD 87** on **30 December**.
+
+Africa waiting times from Kuehne+Nagel **16 to 22 December** remain the latest: **Durban 8.69 days**, **Pointe-Noire 7.08**, **Tema 5.69**, **Lagos Apapa 4.0** and **Mombasa 2.0**. South African road restrictions run until **5 January**.
+
+## What Shippers Should Do
+
+**Bangladesh:** check whether import boxes fall inside the CPA slab window and complete clearance before the **1 January** rent change. Price in the **48,221 TEU** backlog and possible carrier surcharges.
+
+**Israel and Middle East:** separate base ocean freight from January PSS and destination charges, and confirm Saudi Red Sea calls before fixing routing. Review war risk terms for Jeddah and Gulf transshipment.
+
+**Africa:** budget for the **USD 250 per TEU** East Africa PSS from 1 January, and check free time against Durban and Tema waiting days.
+
+Spider Logistics provides China origin consolidation, customs clearance and door to door delivery to Bangladesh, Israel, Africa and the Middle East; send your ready date, cargo details and destination for a dated all in quote.`,
+  },
+  {
     slug: 'middle-east-berth-gridlock-year-end-rates-dec-30-2026',
     title: 'Middle East Berths Jam as Container Rates Close 2026 at a High',
     excerpt: 'Linerlytica Week 52 puts SCFI at 3,881 and 10.9 percent of the fleet at anchor, while MSC TESSA turned back after weeks off Khor Fakkan. Here is what China to Bangladesh, Israel, Africa and Middle East shippers should check before January bookings.',
